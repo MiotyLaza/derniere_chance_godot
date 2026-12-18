@@ -1,0 +1,67 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/lieu_taverne.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/joueur.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/pnj.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/sortie.tscn" id="4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/decor_taverne.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/porte_ambre.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/porte_verte.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/porte_rouge.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/porte_doree.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/comptoir.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/coton.png" id="11"]
+
+[ext_resource type="Script" path="res://scripts/interactif.gd" id="12"]
+
+[node name="LieuTaverne" type="Node2D"]
+script = ExtResource("1")
+nom_lieu = "taverne"
+titre = "Taverne de brume"
+couleur_fond = Color(0.165, 0.102, 0.078, 1)
+decor = ExtResource("5")
+musique = "ambiance_taverne"
+dialogue_arrivee = "porte1_arrivee"
+dialogue_echec = "porte1_echec"
+dialogue_victoire = "porte1_victoire"
+minijeu_scene = "res://scenes/minijeux/minijeu_ivresse.tscn"
+minijeu_nom = "ivresse"
+obstacles = Array[Rect2]([Rect2(0, 0, 1280, 192), Rect2(600, 0, 640, 236), Rect2(440, 330, 400, 90), Rect2(50, 470, 150, 120)])
+teinte = Color(0.82, 0.72, 0.7, 1)
+lumieres = Array[Vector3]([Vector3(352, 90, 3.0), Vector3(928, 90, 3.0), Vector3(128, 190, 3.5)])
+couleur_lumiere = Color(1, 0.69, 0.29, 1)
+energie_lumiere = 0.9
+glow = 0.8
+vignette = 0.4
+particules = "braises"
+
+[node name="Depart" type="Marker2D" parent="."]
+position = Vector2(640, 580)
+
+[node name="Retour" parent="." instance=ExtResource("4")]
+position = Vector2(640, 720)
+destination = "res://scenes/carte.tscn"
+point_arrivee = "DepuisPorte1"
+objet_requis = "Coton hydrophile"
+dialogue_objet = "porte1_sortie_bloquee"
+taille = Vector2(220, 90)
+recul = Vector2(0, -100)
+
+[node name="Vyrelle" parent="." instance=ExtResource("3")]
+position = Vector2(640, 276)
+perso = "vyrelle"
+regard = "bas"
+libelle = "Vyrelle"
+dialogue_id = "porte1_vyrelle"
+
+[node name="Coton" type="Area2D" parent="." groups=["apres_victoire"]]
+position = Vector2(900, 200)
+script = ExtResource("12")
+libelle = "Coton"
+icone = ExtResource("11")
+echelle = 4.0
+rayon = 40.0
+decalage_invite = Vector2(0, -80)
+
+[node name="Joueur" parent="." instance=ExtResource("2")]
+position = Vector2(640, 580)

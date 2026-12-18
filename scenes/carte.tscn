@@ -1,0 +1,101 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/lieu_salle.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/joueur.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/pnj.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/sortie.tscn" id="4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/decor_salle.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/porte_ambre.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/porte_verte.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/porte_rouge.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/porte_doree.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/comptoir.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/coton.png" id="11"]
+
+[ext_resource type="Script" path="res://scripts/interactif.gd" id="12"]
+
+[node name="Carte" type="Node2D"]
+script = ExtResource("1")
+nom_lieu = "salle"
+titre = "La salle blanche"
+couleur_fond = Color(0.957, 0.945, 0.918, 1)
+decor = ExtResource("5")
+musique = "ambiance_salle"
+dialogue_arrivee = "ange_accueil"
+obstacles = Array[Rect2]([Rect2(0, 0, 1280, 205), Rect2(100, 440, 224, 62)])
+teinte = Color(1, 1, 1, 1)
+lumieres = Array[Vector3]([Vector3(200, 250, 2.0), Vector3(480, 250, 2.0), Vector3(800, 250, 2.0), Vector3(1080, 250, 2.0)])
+couleur_lumiere = Color(1, 0.96, 0.85, 1)
+energie_lumiere = 0.35
+glow = 0.5
+vignette = 0.2
+particules = "poussiere"
+
+[node name="Depart" type="Marker2D" parent="."]
+position = Vector2(640, 600)
+
+[node name="DepuisPorte1" type="Marker2D" parent="."]
+position = Vector2(200, 300)
+
+[node name="DepuisPorte2" type="Marker2D" parent="."]
+position = Vector2(480, 300)
+
+[node name="DepuisPorte3" type="Marker2D" parent="."]
+position = Vector2(800, 300)
+
+[node name="DepuisPorteFin" type="Marker2D" parent="."]
+position = Vector2(1080, 300)
+
+[node name="Aeliora" parent="." instance=ExtResource("3")]
+position = Vector2(440, 440)
+libelle = "Parler"
+perso = "aeliora"
+regard = "bas"
+
+[node name="Comptoir" type="Area2D" parent="."]
+position = Vector2(210, 500)
+script = ExtResource("12")
+libelle = "Boutique"
+icone = ExtResource("10")
+rayon = 60.0
+decalage_invite = Vector2(0, -150)
+
+[node name="Porte1" parent="." instance=ExtResource("4")]
+position = Vector2(200, 224)
+destination = "res://scenes/lieu_1_taverne.tscn"
+point_arrivee = "Depart"
+texture_porte = ExtResource("6")
+lueur = Color(1.3, 1.05, 0.7, 1)
+
+[node name="Porte2" parent="." instance=ExtResource("4")]
+position = Vector2(480, 224)
+destination = "res://scenes/lieu_2_salon.tscn"
+point_arrivee = "Depart"
+drapeau_requis = "minijeu_ivresse_reussi"
+objet_requis = "Coton hydrophile"
+dialogue_bloque = "porte2_fermee"
+dialogue_objet = "porte2_sans_coton"
+texture_porte = ExtResource("7")
+lueur = Color(0.8, 1.3, 0.95, 1)
+
+[node name="Porte3" parent="." instance=ExtResource("4")]
+position = Vector2(800, 224)
+destination = "res://scenes/lieu_3_couloir.tscn"
+point_arrivee = "Depart"
+drapeau_requis = "minijeu_pari_reussi"
+dialogue_bloque = "porte3_fermee"
+texture_porte = ExtResource("8")
+lueur = Color(1.35, 0.8, 0.85, 1)
+
+[node name="PorteFin" parent="." instance=ExtResource("4")]
+position = Vector2(1080, 224)
+destination = "res://scenes/lieu_fin.tscn"
+point_arrivee = "Depart"
+drapeau_requis = "minijeu_tentation_reussi"
+dialogue_bloque = "porte_ultime_fermee"
+texture_porte = ExtResource("9")
+apparait_si = "minijeu_tentation_reussi"
+lueur = Color(1.6, 1.4, 0.8, 1)
+
+[node name="Joueur" parent="." instance=ExtResource("2")]
+position = Vector2(640, 600)

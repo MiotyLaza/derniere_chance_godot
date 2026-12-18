@@ -1,0 +1,55 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="Script" path="res://scripts/lieu.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/joueur.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/pnj.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/sortie.tscn" id="4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/decor_couloir.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/porte_ambre.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/porte_verte.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/porte_rouge.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/porte_doree.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/comptoir.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/coton.png" id="11"]
+
+[node name="LieuCouloir" type="Node2D"]
+script = ExtResource("1")
+nom_lieu = "couloir"
+titre = "Couloir de pierre"
+couleur_fond = Color(0.04, 0.04, 0.094, 1)
+decor = ExtResource("5")
+musique = "ambiance_couloir"
+dialogue_arrivee = "porte3_arrivee"
+dialogue_echec = "porte3_echec"
+dialogue_victoire = "porte3_victoire"
+minijeu_scene = "res://scenes/minijeux/minijeu_tentation.tscn"
+minijeu_nom = "tentation"
+obstacles = Array[Rect2]([Rect2(0, 0, 1280, 226), Rect2(0, 528, 1280, 200)])
+teinte = Color(0.85, 0.74, 0.82, 1)
+lumieres = Array[Vector3]([Vector3(200, 56, 3.0), Vector3(560, 56, 3.0), Vector3(920, 56, 3.0), Vector3(1248, 384, 3.5)])
+couleur_lumiere = Color(1, 0.54, 0.29, 1)
+energie_lumiere = 0.95
+glow = 0.8
+vignette = 0.5
+particules = "braises"
+
+[node name="Depart" type="Marker2D" parent="."]
+position = Vector2(160, 380)
+
+[node name="Retour" parent="." instance=ExtResource("4")]
+position = Vector2(1250, 480)
+destination = "res://scenes/carte.tscn"
+point_arrivee = "DepuisPorte3"
+taille = Vector2(70, 200)
+recul = Vector2(-90, 0)
+lueur = Color(1, 1, 1, 1)
+
+[node name="Sylmara" parent="." instance=ExtResource("3")]
+position = Vector2(700, 340)
+perso = "sylmara"
+regard = "gauche"
+libelle = "Sylmara"
+dialogue_id = "porte3_illusion_femme"
+
+[node name="Joueur" parent="." instance=ExtResource("2")]
+position = Vector2(160, 380)
