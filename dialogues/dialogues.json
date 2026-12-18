@@ -1,0 +1,563 @@
+{
+ "intro_accident": {
+  "lignes": [
+   {
+    "n": "Narrateur",
+    "t": "Nuit de Noël. La neige tombe sur une ville endormie."
+   },
+   {
+    "n": "Narrateur",
+    "t": "Eldrion Vaskar sort du dernier bar ouvert, les clés en main, l'âme en miettes."
+   },
+   {
+    "n": "Narrateur",
+    "t": "Plus de fortune. Plus d'épouse. Il lui reste une voiture, et assez d'alcool pour oublier les freins."
+   },
+   {
+    "n": "Narrateur",
+    "t": "Les phares. La glace. Le virage… Puis le silence."
+   }
+  ]
+ },
+ "ange_accueil": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Réveille-toi, Eldrion."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Où… suis-je ? Cette lumière… Je suis mort ?"
+   },
+   {
+    "n": "Aeliora",
+    "t": "Ton corps repose sur la route. Ton âme, elle, hésite encore."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Et toi, qui es-tu ?"
+   },
+   {
+    "n": "Aeliora",
+    "t": "Aeliora, gardienne des secondes chances. Je n'en offre qu'une par siècle."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Trois portes se dressent devant toi. Chacune est un fléau qui t'a dévoré : l'ivresse, le pari, la tentation."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Franchis-les, et la dernière porte te ramènera à la nuit où tout a basculé."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Et si j'échoue ?"
+   },
+   {
+    "n": "Aeliora",
+    "t": "Tu recommences la porte. Mais chaque chute use un peu ton âme."
+   }
+  ],
+  "pose_drapeau": "vu_salle"
+ },
+ "ange_regles": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Avance avec les flèches ou ZQSD. Appuie sur E pour parler et agir."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Tu as quelques cristaux d'âme. Ils se gagnent en vainquant les démons."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Dépense-les chez moi, à la boutique. Les démons ne jouent jamais franc jeu."
+   }
+  ]
+ },
+ "ange_boutique": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Bienvenue dans la boutique des limbes."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Un bonbon pour éviter une tentation, un chocolat pour courir plus vite, une loupe pour voir ce qui se cache dans les verres."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Choisis bien. Les cristaux ne repoussent pas."
+   }
+  ]
+ },
+ "boutique_achat": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Excellent choix. Ne le gaspille pas."
+   }
+  ]
+ },
+ "boutique_pauvre": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Tes cristaux ne suffisent pas. Reviens plus riche."
+   }
+  ]
+ },
+ "boutique_plein": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Tu en as déjà assez. Garde ta monnaie pour plus tard."
+   }
+  ]
+ },
+ "ange_conseil_0": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Commence par la porte d'ambre. C'est là que tout a commencé."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Vyrelle ne triche pas, elle séduit. Ne bois pas plus vite que toi-même."
+   }
+  ]
+ },
+ "ange_conseil_1": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Tu as tenu debout. Ce n'était que l'échauffement."
+   },
+   {
+    "n": "Aeliora",
+    "t": "La porte verte t'attend. Ozmaros ne perd jamais… sauf quand on a un peu de coton."
+   }
+  ]
+ },
+ "ange_conseil_2": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Tu as battu un tricheur à son propre jeu. Voilà de la lucidité."
+   },
+   {
+    "n": "Aeliora",
+    "t": "La porte rouge est la plus douce, donc la plus dangereuse. Regarde droit devant toi."
+   }
+  ]
+ },
+ "ange_conseil_3": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Tu as traversé les trois fléaux. Écoute-moi bien."
+   },
+   {
+    "n": "Aeliora",
+    "t": "La porte dorée vient d'apparaître. Derrière elle, tu pourras tout refaire. Ou tout reperdre."
+   }
+  ]
+ },
+ "porte2_fermee": {
+  "lignes": [
+   {
+    "n": "Narrateur",
+    "t": "La porte verte reste close. Il faut d'abord vaincre l'ivresse."
+   }
+  ]
+ },
+ "porte3_fermee": {
+  "lignes": [
+   {
+    "n": "Narrateur",
+    "t": "La porte rouge reste close. Il faut d'abord vaincre le pari."
+   }
+  ]
+ },
+ "porte_ultime_fermee": {
+  "lignes": [
+   {
+    "n": "Narrateur",
+    "t": "Aucune porte dorée ici. Pas encore."
+   }
+  ]
+ },
+ "objet_bonbon": {
+  "lignes": [
+   {
+    "n": "Eldrion",
+    "t": "Le bonbon fond sur ma langue. L'image se dissipe."
+   }
+  ]
+ },
+ "objet_loupe": {
+  "lignes": [
+   {
+    "n": "Eldrion",
+    "t": "À travers la loupe, un verre brille plus fort que les autres."
+   }
+  ]
+ },
+ "objet_chocolat": {
+  "lignes": [
+   {
+    "n": "Eldrion",
+    "t": "Le chocolat me réchauffe. Mes jambes sont plus légères."
+   }
+  ]
+ },
+ "porte1_arrivee": {
+  "lignes": [
+   {
+    "n": "Narrateur",
+    "t": "Une taverne de brume. Des verres alignés, une odeur de rhum et de cire chaude."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Chaque verre cache un degré différent. Observe, Eldrion. Ne bois pas à l'aveugle."
+   },
+   {
+    "n": "Vyrelle",
+    "t": "Tiens, un habitué ! Assieds-toi, mon beau."
+   },
+   {
+    "n": "Vyrelle",
+    "t": "La règle est simple : tu lances la balle, et dans le verre où elle tombe, mon verre se vide… dans ma gorge. Ou dans la tienne, si c'est moi qui vise."
+   },
+   {
+    "n": "Vyrelle",
+    "t": "Le premier à cent pour cent s'effondre. Et son âme est à moi."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Je n'ai pas peur d'un verre."
+   },
+   {
+    "n": "Vyrelle",
+    "t": "C'est exactement ce que disent tous mes clients."
+   }
+  ]
+ },
+ "porte1_echec": {
+  "lignes": [
+   {
+    "n": "Vyrelle",
+    "t": "Déjà à terre ? Ils font pourtant tous la même tête."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Relève-toi. Cherche le verre le plus fort, et vise-le."
+   }
+  ]
+ },
+ "porte1_victoire": {
+  "lignes": [
+   {
+    "n": "Vyrelle",
+    "t": "Impossible… Moi, sous la table ?"
+   },
+   {
+    "n": "Eldrion",
+    "t": "Je connais trop bien cette sensation. Je n'ai plus envie de la retrouver."
+   },
+   {
+    "n": "Vyrelle",
+    "t": "Tu me fais pitié, et c'est rare. Prends ce que tu veux, et file."
+   }
+  ]
+ },
+ "porte1_coton": {
+  "lignes": [
+   {
+    "n": "Narrateur",
+    "t": "Sur le comptoir traîne un coton hydrophile, gorgé de rien du tout. Eldrion le ramasse."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Garde-le précieusement. À la prochaine porte, tu en auras besoin."
+   }
+  ],
+  "donne_objet": "Coton hydrophile",
+  "pose_drapeau": "coton_pris"
+ },
+ "porte1_sortie_bloquee": {
+  "lignes": [
+   {
+    "n": "Narrateur",
+    "t": "Quelque chose sur le comptoir semble utile. Fouille avant de partir."
+   }
+  ]
+ },
+ "porte1_vyrelle": {
+  "lignes": [
+   {
+    "n": "Vyrelle",
+    "t": "Tu me fais pitié, et c'est rare. Prends ce que tu veux, et file."
+   }
+  ]
+ },
+ "porte2_arrivee": {
+  "lignes": [
+   {
+    "n": "Narrateur",
+    "t": "Un salon de jeu aux lustres noirs. Deux verres d'eau, un tas de pièces d'or."
+   },
+   {
+    "n": "Ozmaros",
+    "t": "Bienvenue, monsieur Vaskar. J'ai suivi votre carrière avec un intérêt… comptable."
+   },
+   {
+    "n": "Ozmaros",
+    "t": "Deux verres. Chacun y glisse des pièces, une à cinq par tour. Le premier qui fait déborder le sien perd."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Ton verre est à moitié vide, et le mien est plein à ras bord !"
+   },
+   {
+    "n": "Ozmaros",
+    "t": "Ah bon ? Je n'avais pas remarqué."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Si tu poses plus d'une pièce, tu perds sur-le-champ. Mais regarde ce que tu tiens dans la main."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Le coton. Il boit l'eau…"
+   },
+   {
+    "n": "Aeliora",
+    "t": "Tamponne, doucement, petit à petit. Garde ton sang-froid."
+   }
+  ]
+ },
+ "porte2_sans_coton": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Tu n'as pas pris le coton ! Retourne à la porte d'ambre."
+   }
+  ]
+ },
+ "porte2_echec": {
+  "lignes": [
+   {
+    "n": "Ozmaros",
+    "t": "Débordement. Quelle tristesse. Recommençons, voulez-vous ?"
+   },
+   {
+    "n": "Aeliora",
+    "t": "Une pièce par tour, pas plus. Le coton fait le reste."
+   }
+  ]
+ },
+ "porte2_victoire": {
+  "lignes": [
+   {
+    "n": "Ozmaros",
+    "t": "Mon verre… déborde ?! Non, c'est impossible. J'avais tout calculé !"
+   },
+   {
+    "n": "Eldrion",
+    "t": "Tu avais tout truqué. Ce n'est pas pareil."
+   },
+   {
+    "n": "Ozmaros",
+    "t": "Prenez vos gains, monsieur Vaskar. Et ne revenez jamais."
+   }
+  ]
+ },
+ "porte2_ozmaros": {
+  "lignes": [
+   {
+    "n": "Ozmaros",
+    "t": "Prenez vos gains, monsieur Vaskar. Et ne revenez jamais."
+   }
+  ]
+ },
+ "porte3_arrivee": {
+  "lignes": [
+   {
+    "n": "Narrateur",
+    "t": "Un long couloir de pierre rouge. À sa gauche, un ravin sans fond."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Traverse. C'est tout. Le plus simple de tous tes défis."
+   },
+   {
+    "n": "Sylmara",
+    "t": "Si simple… que je me demande si tu y arriveras."
+   },
+   {
+    "n": "Sylmara",
+    "t": "Je ne te pousserai pas, Eldrion. C'est toi qui sauteras."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Ne l'écoute pas. Quand les images apparaissent, clique sur les boutons avant qu'elles t'attirent."
+   }
+  ]
+ },
+ "porte3_illusion_femme": {
+  "lignes": [
+   {
+    "n": "Sylmara (voix d'Elowen)",
+    "t": "Eldrion… viens, je te pardonne tout. Il suffit d'un pas."
+   }
+  ]
+ },
+ "porte3_illusion_mere": {
+  "lignes": [
+   {
+    "n": "Sylmara (voix de sa mère)",
+    "t": "Mon fils, tu as l'air si fatigué. Viens te reposer."
+   }
+  ]
+ },
+ "porte3_illusion_pere": {
+  "lignes": [
+   {
+    "n": "Sylmara (voix de son père)",
+    "t": "Je suis fier de toi, mon garçon. Approche."
+   }
+  ]
+ },
+ "porte3_illusion_resiste": {
+  "lignes": [
+   {
+    "n": "Eldrion",
+    "t": "Vous n'êtes pas réels. Je ne vous suivrai plus."
+   }
+  ]
+ },
+ "porte3_echec": {
+  "lignes": [
+   {
+    "n": "Sylmara",
+    "t": "Tu es tombé si facilement. Je n'ai même pas eu à insister."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Tu as le droit de recommencer. Ne l'oublie pas."
+   }
+  ]
+ },
+ "porte3_victoire": {
+  "lignes": [
+   {
+    "n": "Sylmara",
+    "t": "Personne ne résiste à ceux qu'il aime. Sauf toi, apparemment."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Je les aime trop pour les laisser me voir tomber encore."
+   },
+   {
+    "n": "Sylmara",
+    "t": "Alors va. La porte dorée t'attend."
+   }
+  ]
+ },
+ "fin_arrivee": {
+  "lignes": [
+   {
+    "n": "Narrateur",
+    "t": "La porte s'ouvre sur un trottoir enneigé. Le bar est là, ses néons clignotent."
+   },
+   {
+    "n": "Narrateur",
+    "t": "C'est la nuit de Noël. Eldrion tient les clés de sa voiture. Rien n'a encore eu lieu."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Voilà le moment où tout a basculé. Tu connais la suite."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Cette fois, c'est toi qui choisis."
+   }
+  ]
+ },
+ "fin_mauvaise": {
+  "lignes": [
+   {
+    "n": "Narrateur",
+    "t": "Les phares. La glace. Le virage…"
+   },
+   {
+    "n": "Aeliora",
+    "t": "Tu n'as rien appris, Eldrion. Reviens quand tu l'auras compris."
+   }
+  ]
+ },
+ "fin_bonne": {
+  "lignes": [
+   {
+    "n": "Eldrion",
+    "t": "Les clés ne servent plus à rien. Un taxi, s'il vous plaît."
+   },
+   {
+    "n": "Narrateur",
+    "t": "Il compose un numéro qu'il n'avait plus osé appeler depuis des mois."
+   },
+   {
+    "n": "Elowen",
+    "t": "Eldrion ? Il est tard… Tu vas bien ?"
+   },
+   {
+    "n": "Eldrion",
+    "t": "Pas encore. Mais je vais mieux, Elowen. Je te le promets."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Une seconde chance ne se mérite pas. Elle se prend."
+   },
+   {
+    "n": "Narrateur",
+    "t": "Le taxi passe sous la neige. Pour la première fois depuis longtemps, la nuit est paisible."
+   }
+  ],
+  "pose_drapeau": "fin_jeu"
+ },
+ "fin_bonne_etoiles": {
+  "lignes": [
+   {
+    "n": "Eldrion",
+    "t": "Les clés ne servent plus à rien. Un taxi, s'il vous plaît."
+   },
+   {
+    "n": "Narrateur",
+    "t": "Il compose un numéro qu'il n'avait plus osé appeler depuis des mois."
+   },
+   {
+    "n": "Elowen",
+    "t": "Eldrion ? Il est tard… Tu vas bien ?"
+   },
+   {
+    "n": "Eldrion",
+    "t": "Pas encore. Mais je vais mieux, Elowen. Je te le promets."
+   },
+   {
+    "n": "Elowen",
+    "t": "Je t'attendrai à la maison. Rentre doucement."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Une seconde chance ne se mérite pas. Elle se prend."
+   },
+   {
+    "n": "Narrateur",
+    "t": "Le taxi passe sous la neige. Pour la première fois depuis longtemps, la nuit est paisible."
+   }
+  ],
+  "pose_drapeau": "fin_jeu"
+ }
+}
