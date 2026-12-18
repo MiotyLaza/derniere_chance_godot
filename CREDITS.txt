@@ -1,0 +1,39 @@
+DERNIÈRE TOURNÉE — CRÉDITS (v3)
+
+Jeu : Godot 4 (GDScript), licence MIT — https://godotengine.org
+
+Polices (licence SIL Open Font License 1.1)
+- Cinzel — Natanael Gama — https://fonts.google.com/specimen/Cinzel
+- Lato — Łukasz Dziedzic — https://fonts.google.com/specimen/Lato
+  (fichiers : assets/fonts/)
+
+Personnages (v3)
+- Aeliora, Eldrion, Elowen, Ozmaros, Sylmara, Vyrelle : planches fournies
+  dans le pack « personnages », découpées et normalisées par
+  tools/prepare_personnages.py (feuilles 3 x 4 cases de 80 x 112 px).
+- Ozmaros : découpe refaite à partir des silhouettes (visage entier visible),
+  galons et bottes passés en vert émeraude, nœud papillon de croupier ajouté.
+- Mère et père (illusions de la porte 3) : anciens sprites du projet,
+  agrandis au même format par le même script.
+- Ailes de démon (Vyrelle, Sylmara) : dessinées par tools/gen_ailes.py.
+  Les ailes d'Aeliora sont celles de sa planche, animées par le shader de
+  scripts/personnage_sprite.gd.
+- Animations : respiration, flottement, balancement, battement d'ailes, salut
+  et marche animés par scripts/personnage_sprite.gd.
+
+Décors, objets, portes et interface : originaux, générés par script
+(tools/gen_props.py, gen_decors.py).
+
+Sons et ambiances (v1) : originaux, synthétisés par script (tools/gen_sfx.py).
+
+Pack de sons (v2, fourni dans pack_sons)
+- « DOORWood_Porte qui claque 4 (ID 1501) » — LaSonotheque.fr
+  (assets/sfx/porte_bois.wav)
+- « Menu Selection Click » (assets/sfx/menu_clic.wav)
+- « mixkit-retro-game-notification-212 » — Mixkit
+  (assets/sfx/notification.wav)
+- Musiques des défis : musique_porte1.mp3, musique_porte2.mp3,
+  musique_porte3.mp3 (assets/sfx/)
+
+Inspirations (aucun asset repris) : Un chant de Noël (Charles Dickens),
+JoJo's Bizarre Adventure (le duel des verres), l'esthétique des jeux Pokémon GBA.
