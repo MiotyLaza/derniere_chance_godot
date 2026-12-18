@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Membre** | 4381 (nom et prénom à compléter) |
+| **Membre** | 4381 (RANDRIANASOLO Mihajatiana) |
 | **Rôle** | Direction artistique, développeur, assets et prologue |
 | **Équipe** | 4257, 4247, 4381 |
 | **Heures prévues** | 30 h |
@@ -89,40 +89,3 @@ Je donne son visuel et son ambiance au jeu. Je prépare les ressources (polices,
 
 ---
 
-## 4. Journal de bord
-
-À compléter chaque jour : heures réelles, ce qui a été fait, problèmes rencontrés.
-
-### Mardi 15 décembre — ___ h réalisées
-- **Fait :**
-- **Problèmes :**
-- **Prochaine étape :**
-
-### Mercredi 16 décembre — ___ h réalisées
-- **Fait :**
-- **Problèmes :**
-- **Prochaine étape :**
-
-### Jeudi 17 décembre — ___ h réalisées
-- **Fait :**
-- **Problèmes :**
-- **Prochaine étape :**
-
-### Vendredi 18 décembre — ___ h réalisées
-- **Fait :**
-- **Problèmes :**
-- **Bilan du dépôt :**
-
----
-
-## 5. Ma contribution à la livraison
-
-- **Ce que j'ai produit :** polices, sons, sprites détourés, décors SVG, classe de base et trois minijeux, prologue animé, effets visuels et shader, écran titre, README.
-- **Fichiers dont je suis responsable :** `assets/` (art, fonts, sfx, sprites), `scripts/minijeu*.gd`, `scripts/prologue.gd`, `scripts/fx_lieu.gd`, `shaders/film.gdshader`, `scenes/prologue.tscn`, `LISEZMOI.md`.
-- **Ressources externes :** Cinzel et Lato (SIL OFL 1.1), sons du pack fourni, Mixkit. Les sources et licences sont listées dans `CREDITS.txt`.
-
-## 6. Bilan personnel
-
-- **Ce qui a bien marché :**
-- **Ce que je referais autrement :**
-- **Ce que je n'ai pas pu faire :**
