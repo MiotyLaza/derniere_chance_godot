@@ -1,6 +1,20 @@
-DERNIÈRE TOURNÉE — CRÉDITS (v4)
+DERNIÈRE TOURNÉE — CRÉDITS (v5)
 
-Jeu : Godot 4 (GDScript), licence MIT — https://godotengine.org
+Jeu : Godot 4.7 (GDScript), licence MIT — https://godotengine.org
+
+Équipe de développement
+- Membre 4257 — Développeur gameplay : logique de jeu (GameState, boîte de
+  dialogue, transitions, boutique, objets interactifs), déplacement du joueur,
+  PNJ, sorties et logique des lieux, écrans titre et de fin, effets sonores,
+  crédits, LISEZMOI, .gitignore et dossier de livraison.
+- Membre 4247 — Outils, données et scènes : scripts Python de génération
+  (accessoires, ailes, dialogues, sons, préparation des personnages), scripts
+  de test automatisés, scènes Godot (carte, lieux, joueur, PNJ, sorties,
+  minijeux, écrans), dialogues/dialogues.json et project.godot.
+- Membre 4381 — Direction artistique, développeur, assets et prologue :
+  arborescence assets/, polices, effets sonores et ambiances, sprites PNG
+  détourés, décors SVG, minijeux (base, ivresse, pari, tentation), prologue
+  animé, effets visuels, écran titre et README.
 
 Polices (licence SIL Open Font License 1.1)
 - Cinzel — Natanael Gama — https://fonts.google.com/specimen/Cinzel
@@ -20,6 +34,12 @@ Personnages (v3)
   scripts/personnage_sprite.gd.
 - Animations : respiration, flottement, balancement, battement d'ailes, salut
   et marche animés par scripts/personnage_sprite.gd.
+- Planches des personnages : packs et fichiers fournis à l'équipe pour le
+  projet, usage pédagogique (licence à préciser par l'équipe).
+
+Image de l'écran titre (v5) : illustration « Vers la lumière », fournie à
+l'équipe pour le projet (assets/art/titre.png). Usage pédagogique (licence à
+préciser par l'équipe).
 
 Décors, portes, comptoir et illustrations du prologue (v4) : images
 vectorielles SVG originales dessinées à la main (assets/art/*.svg) : limbes,
@@ -36,10 +56,16 @@ Pack de sons (v2, fourni dans pack_sons)
 - « DOORWood_Porte qui claque 4 (ID 1501) » — LaSonotheque.fr
   (assets/sfx/porte_bois.wav)
 - « Menu Selection Click » (assets/sfx/menu_clic.wav)
-- « mixkit-retro-game-notification-212 » — Mixkit
+- « mixkit-retro-game-notification-212 » — Mixkit, licence gratuite Mixkit
   (assets/sfx/notification.wav)
 - Musiques des défis : musique_porte1.mp3, musique_porte2.mp3,
-  musique_porte3.mp3 (assets/sfx/)
+  musique_porte3.mp3 (assets/sfx/). Sources indiquées dans le dossier de
+  livraison : LaSonotheque.fr, pack_sons fourni, Mixkit. À préciser fichier
+  par fichier.
+
+Outils d'IA
+- Claude (Anthropic), via Claude Desktop : aide à la programmation GDScript
+  (écrans, minijeux, choix, effets).
 
 Inspirations (aucun asset repris) : Un chant de Noël (Charles Dickens),
 JoJo's Bizarre Adventure (le duel des verres), l'esthétique des jeux Pokémon GBA.
