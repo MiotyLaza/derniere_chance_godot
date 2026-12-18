@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="mur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A0F1C"/>
+      <stop offset="1" stop-color="#7A2A3A"/>
+    </linearGradient>
+    <linearGradient id="dalle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A3A4A"/>
+      <stop offset="1" stop-color="#5A2230"/>
+    </linearGradient>
+    <linearGradient id="gouffre" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A0A2A"/>
+      <stop offset="0.35" stop-color="#2A0E3A"/>
+      <stop offset="1" stop-color="#05030F"/>
+    </linearGradient>
+    <radialGradient id="lueur" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFB060" stop-opacity="0.8"/>
+      <stop offset="0.5" stop-color="#FF7A30" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FF7A30" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="abime" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#B04AD8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#B04AD8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sortie" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFF6D0" stop-opacity="0"/>
+      <stop offset="0.6" stop-color="#FFF6D0" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="flamme" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#FF7A1A"/>
+      <stop offset="0.6" stop-color="#FFC040"/>
+      <stop offset="1" stop-color="#FFF6B0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF6D0" stop-opacity="0.55"/><stop offset="1" stop-color="#FFF6D0" stop-opacity="0"/></radialGradient>
+    <g id="torche">
+      <path d="M-8 60L8 60L5 18H-5Z" fill="#2A1218"/>
+      <path d="M-14 22L14 22L10 10H-10Z" fill="#5A2230"/>
+      <path d="M-12 12Q-16 -12 0 -34Q16 -12 12 12Z" fill="url(#flamme)"/>
+      <path d="M-5 10Q-6 -6 0 -18Q6 -6 5 10Z" fill="#FFFBE0"/>
+    </g>
+  </defs>
+
+  <!-- ===== MUR DE BRIQUES ===== -->
+  <rect width="1280" height="232" fill="url(#mur)"/>
+  <g stroke="#1E0810" stroke-opacity="0.55" stroke-width="3" fill="none">
+    <path d="M0 24H1280 M0 54H1280 M0 84H1280 M0 114H1280 M0 144H1280 M0 174H1280 M0 204H1280"/>
+    <path d="M60 0V24 M200 0V24 M340 0V24 M480 0V24 M620 0V24 M760 0V24 M900 0V24 M1040 0V24 M1180 0V24
+             M130 24V54 M270 24V54 M410 24V54 M550 24V54 M690 24V54 M830 24V54 M970 24V54 M1110 24V54 M1250 24V54
+             M60 54V84 M200 54V84 M340 54V84 M480 54V84 M620 54V84 M760 54V84 M900 54V84 M1040 54V84 M1180 54V84
+             M130 84V114 M270 84V114 M410 84V114 M550 84V114 M690 84V114 M830 84V114 M970 84V114 M1110 84V114 M1250 84V114
+             M60 114V144 M200 114V144 M340 114V144 M480 114V144 M620 114V144 M760 114V144 M900 114V144 M1040 114V144 M1180 114V144
+             M130 144V174 M270 144V174 M410 144V174 M550 144V174 M690 144V174 M830 144V174 M970 144V174 M1110 144V174 M1250 144V174
+             M60 174V204 M200 174V204 M340 174V204 M480 174V204 M620 174V204 M760 174V204 M900 174V204 M1040 174V204 M1180 174V204"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.05">
+    <rect x="62" y="26" width="66" height="26"/><rect x="342" y="86" width="66" height="26"/><rect x="622" y="26" width="66" height="26"/><rect x="902" y="146" width="66" height="26"/><rect x="132" y="176" width="66" height="26"/><rect x="772" y="86" width="56" height="26"/>
+  </g>
+  <rect y="204" width="1280" height="32" fill="#1E0810" opacity="0.5"/>
+  <rect y="226" width="1280" height="6" fill="#B04A5A"/>
+
+  <!-- ===== SOL DU COULOIR ===== -->
+  <rect y="230" width="1280" height="300" fill="url(#dalle)"/>
+  <g fill="#6E2A3A" opacity="0.75">
+    <path d="M0 230h100v50H0z M200 230h100v50H200z M400 230h100v50H400z M600 230h100v50H600z M800 230h100v50H800z M1000 230h100v50H1000z M1200 230h100v50H1200z
+             M100 280h100v50H100z M300 280h100v50H300z M500 280h100v50H500z M700 280h100v50H700z M900 280h100v50H900z M1100 280h100v50H1100z
+             M0 330h100v50H0z M200 330h100v50H200z M400 330h100v50H400z M600 330h100v50H600z M800 330h100v50H800z M1000 330h100v50H1000z M1200 330h100v50H1200z
+             M100 380h100v50H100z M300 380h100v50H300z M500 380h100v50H500z M700 380h100v50H700z M900 380h100v50H900z M1100 380h100v50H1100z
+             M0 430h100v50H0z M200 430h100v50H200z M400 430h100v50H400z M600 430h100v50H600z M800 430h100v50H800z M1000 430h100v50H1000z M1200 430h100v50H1200z
+             M100 480h100v50H100z M300 480h100v50H300z M500 480h100v50H500z M700 480h100v50H700z M900 480h100v50H900z M1100 480h100v50H1100z"/>
+  </g>
+  <g stroke="#2A0E18" stroke-opacity="0.6" stroke-width="2" fill="none">
+    <path d="M0 280H1280 M0 330H1280 M0 380H1280 M0 430H1280 M0 480H1280"/>
+  </g>
+  <!-- poussière de lumière des torches -->
+  <ellipse cx="200" cy="236" rx="190" ry="60" fill="url(#lueur)" opacity="0.8"/>
+  <ellipse cx="560" cy="236" rx="190" ry="60" fill="url(#lueur)" opacity="0.8"/>
+  <ellipse cx="920" cy="236" rx="190" ry="60" fill="url(#lueur)" opacity="0.8"/>
+  <rect y="230" width="1280" height="40" fill="#000" opacity="0.25"/>
+
+  <!-- ===== LE RAVIN ===== -->
+  <rect y="526" width="1280" height="194" fill="url(#gouffre)"/>
+  <ellipse cx="640" cy="640" rx="700" ry="120" fill="url(#abime)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M60 600Q300 570 520 610T1000 600T1280 620" stroke="#B04AD8" stroke-width="3" opacity="0.5"/>
+    <path d="M0 650Q260 620 480 660T980 650T1280 670" stroke="#6A3FA0" stroke-width="3" opacity="0.5"/>
+    <path d="M0 700Q300 680 600 710T1280 700" stroke="#3A2A7A" stroke-width="3" opacity="0.6"/>
+  </g>
+  <!-- bord du ravin : pierres brisées -->
+  <path d="M0 512L40 520L70 506L130 526L190 508L260 530L320 512L420 534L500 514L580 530L660 516L760 536L860 514L950 532L1040 512L1130 530L1200 510L1280 524V546L1200 540L1130 550L1040 536L950 552L860 538L760 556L660 540L580 552L500 538L420 556L320 538L260 552L190 536L130 548L70 534L40 546L0 538Z" fill="#4A1A28"/>
+  <path d="M0 512L40 520L70 506L130 526L190 508L260 530L320 512L420 534L500 514L580 530L660 516L760 536L860 514L950 532L1040 512L1130 530L1200 510L1280 524" stroke="#C4607A" stroke-width="3" fill="none"/>
+  <!-- pierres qui tombent -->
+  <g fill="#3A1220">
+    <path d="M300 566l18-6 10 14-14 10z"/><path d="M820 580l14-8 14 10-10 12z"/><path d="M1060 570l10-6 12 12-12 8z"/><path d="M520 590l12-6 10 10-12 8z"/>
+  </g>
+
+  <!-- ===== TORCHES ===== -->
+  <g>
+    <ellipse cx="200" cy="80" rx="170" ry="170" fill="url(#lueur)"/>
+    <ellipse cx="560" cy="80" rx="170" ry="170" fill="url(#lueur)"/>
+    <ellipse cx="920" cy="80" rx="170" ry="170" fill="url(#lueur)"/>
+    <use href="#torche" x="200" y="60"/><use href="#torche" x="560" y="60"/><use href="#torche" x="920" y="60"/>
+  </g>
+
+  <!-- ===== ARCHE DE SORTIE ===== -->
+  <path d="M1140 480V312Q1140 262 1210 262Q1280 262 1280 312V480Z" fill="#1E0810"/>
+  <path d="M1156 480V316Q1156 278 1210 278Q1264 278 1264 316V480Z" fill="url(#sortie)"/>
+  <ellipse cx="1240" cy="380" rx="260" ry="240" fill="url(#halo)"/>
+  <path d="M1140 480V312Q1140 262 1210 262Q1280 262 1280 312" fill="none" stroke="#C4607A" stroke-width="5"/>
+  <path d="M1140 482H1280" stroke="#C4607A" stroke-width="4"/>
+</svg>

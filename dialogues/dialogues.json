@@ -559,5 +559,253 @@
    }
   ],
   "pose_drapeau": "fin_jeu"
+ },
+ "offre_loupe": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Attends, Eldrion. Avant d'ouvrir la porte d'ambre."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Vyrelle sert des verres dont personne ne connaît le degré. Sauf celui qui regarde de près."
+   },
+   {
+    "n": "Aeliora",
+    "t": "J'ai là une loupe. Elle révèle le verre le plus fort, celui qui t'achèverait. Quinze cristaux d'âme."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Une loupe… pour boire plus intelligemment ?"
+   },
+   {
+    "n": "Aeliora",
+    "t": "Pour ne pas boire du tout, si tu es malin. À toi de voir."
+   }
+  ]
+ },
+ "loupe_achat": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Sage décision. Un homme qui regarde de près ne tombe qu'une fois."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Quinze cristaux de moins… J'espère qu'elle les vaut."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Appuie sur X pendant la partie. Et ne la gaspille pas."
+   }
+  ]
+ },
+ "loupe_refus": {
+  "lignes": [
+   {
+    "n": "Eldrion",
+    "t": "Je me débrouillerai. J'ai assez bu dans ma vie pour connaître le goût du danger."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Fierté ou imprudence ? Nous le saurons bientôt."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Garde tes cristaux. Si tu gagnes sans elle, je saurai m'en souvenir."
+   }
+  ]
+ },
+ "loupe_vol_reussi": {
+  "lignes": [
+   {
+    "n": "Narrateur",
+    "t": "Pendant qu'Aeliora regarde la porte, les doigts d'Eldrion se glissent dans sa sacoche. La loupe change de main."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Une loupe. Gratuite."
+   },
+   {
+    "n": "Aeliora",
+    "t": "…Bonne chance, Eldrion."
+   },
+   {
+    "n": "Narrateur",
+    "t": "Elle n'a pas bougé d'un cil. Trop calme pour être honnête."
+   }
+  ]
+ },
+ "loupe_vol_rate": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Tu crois vraiment que j'ignore ce qui se passe dans mon propre sac ?"
+   },
+   {
+    "n": "Narrateur",
+    "t": "Dix cristaux s'évanouissent de la bourse d'Eldrion, comme un souffle."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Voilà pour le dérangement. Et la loupe coûtera désormais plus cher."
+   },
+   {
+    "n": "Eldrion",
+    "t": "…Je l'ai bien mérité."
+   }
+  ]
+ },
+ "vyrelle_loupe_oui": {
+  "lignes": [
+   {
+    "n": "Vyrelle",
+    "t": "Une loupe ? Comme c'est… prudent. Chez moi, on appelle ça de la tricherie polie."
+   },
+   {
+    "n": "Vyrelle",
+    "t": "Mais je suis beau joueur. Regarde donc de près, mon beau."
+   }
+  ]
+ },
+ "vyrelle_loupe_non": {
+  "lignes": [
+   {
+    "n": "Vyrelle",
+    "t": "Pas de loupe ? Voilà un client courageux. Ou un client perdu."
+   },
+   {
+    "n": "Vyrelle",
+    "t": "J'adore les deux. Ils tombent de plus haut."
+   }
+  ]
+ },
+ "vyrelle_loupe_vol": {
+  "lignes": [
+   {
+    "n": "Vyrelle",
+    "t": "Tu as la mine de quelqu'un qui s'est fait gronder par un ange."
+   },
+   {
+    "n": "Vyrelle",
+    "t": "Assieds-toi. Les mauvais élèves sont mes préférés."
+   }
+  ]
+ },
+ "vyrelle_bouteille": {
+  "lignes": [
+   {
+    "n": "Narrateur",
+    "t": "La bouteille est lourde, tiède, presque vivante. Eldrion la glisse sous son manteau."
+   },
+   {
+    "n": "Vyrelle",
+    "t": "Bon appétit, mon beau. Elle te tiendra compagnie… longtemps."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Je ne te juge pas, Eldrion. Mais l'odeur te suivra jusqu'à la prochaine porte."
+   }
+  ]
+ },
+ "vyrelle_refus": {
+  "lignes": [
+   {
+    "n": "Vyrelle",
+    "t": "Tu refuses ? Personne ne refuse. Personne, jamais."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Je ne veux plus rien devoir à une bouteille."
+   },
+   {
+    "n": "Vyrelle",
+    "t": "…Tiens. Un bonbon, alors. Les gens comme toi en auront besoin, plus loin."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Elle t'a offert quelque chose, Eldrion. Ce n'est pas rien, venant d'elle."
+   }
+  ]
+ },
+ "pari_offre": {
+  "lignes": [
+   {
+    "n": "Ozmaros",
+    "t": "Avant de commencer, monsieur Vaskar, un petit intérêt ? Misez des cristaux d'âme."
+   },
+   {
+    "n": "Ozmaros",
+    "t": "Si vous l'emportez, je vous en rends le triple. Je suis généreux, les soirs de Noël."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Et si je perds ?"
+   },
+   {
+    "n": "Ozmaros",
+    "t": "Je les garde. Ce serait bien le moins."
+   }
+  ]
+ },
+ "pari_mise": {
+  "lignes": [
+   {
+    "n": "Ozmaros",
+    "t": "Un homme de goût. La maison note votre mise."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Tu n'as droit qu'à un seul essai pour la gagner. Concentre-toi."
+   }
+  ]
+ },
+ "pari_sans_mise": {
+  "lignes": [
+   {
+    "n": "Ozmaros",
+    "t": "Prudent. Les prudents sont rarement riches, monsieur Vaskar."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Les riches sont rarement vivants, la nuit de Noël."
+   }
+  ]
+ },
+ "pari_gain": {
+  "lignes": [
+   {
+    "n": "Ozmaros",
+    "t": "Votre mise, rendue au triple. Je déteste perdre, mais je déteste plus encore les dettes."
+   },
+   {
+    "n": "Eldrion",
+    "t": "Ça, c'est la première chose honnête que tu dis."
+   }
+  ]
+ },
+ "fin_bilan_haute": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Tu as été honnête avec moi jusqu'au bout, Eldrion. C'est rare."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Alors, un dernier conseil : ne perds pas cette honnêteté en route."
+   }
+  ]
+ },
+ "fin_bilan_basse": {
+  "lignes": [
+   {
+    "n": "Aeliora",
+    "t": "Je savais pour tes petites ruses, Eldrion. La loupe. La bouteille."
+   },
+   {
+    "n": "Aeliora",
+    "t": "Je t'ai laissé passer quand même. Ne me fais pas regretter."
+   }
+  ]
  }
 }

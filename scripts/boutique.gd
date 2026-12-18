@@ -99,7 +99,7 @@ func _rafraichir() -> void:
 			possede = "  (acquis)" if GameState.a_chocolat else ""
 		else:
 			possede = "  (x%d)" % GameState.stock[a["id"]]
-		_lignes[i].text = "  %s — %d cristaux%s\n  %s" % [a["nom"], GameState.PRIX[a["id"]], possede, a["effet"]]
+		_lignes[i].text = "  %s — %d cristaux%s\n  %s" % [a["nom"], GameState.prix(a["id"]), possede, a["effet"]]
 		var st := StyleBoxFlat.new()
 		st.bg_color = Color("2D3470") if i == _choix else Color("232850")
 		st.border_color = Color("F5C842") if i == _choix else Color("4A5090")

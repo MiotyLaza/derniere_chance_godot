@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070B22"/>
+      <stop offset="0.6" stop-color="#16225A"/>
+      <stop offset="1" stop-color="#2E3C86"/>
+    </linearGradient>
+    <linearGradient id="neige" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9D6F5"/>
+      <stop offset="1" stop-color="#F4F8FF"/>
+    </linearGradient>
+    <linearGradient id="route" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A4260"/>
+      <stop offset="1" stop-color="#1E2440"/>
+    </linearGradient>
+    <linearGradient id="brique" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A3A34"/>
+      <stop offset="1" stop-color="#4A2220"/>
+    </linearGradient>
+    <radialGradient id="lampe" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE49A" stop-opacity="0.85"/>
+      <stop offset="0.45" stop-color="#FFD060" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#FFD060" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="neon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF4FA8" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#FF4FA8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vitre" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE9A0"/>
+      <stop offset="1" stop-color="#FFB040"/>
+    </linearGradient>
+    <linearGradient id="voiture" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8FA0C0"/>
+      <stop offset="1" stop-color="#4A5878"/>
+    </linearGradient>
+    <g id="sapin">
+      <rect x="-6" y="40" width="12" height="26" fill="#3A2214"/>
+      <path d="M0 -64L30 -22H-30Z" fill="#0F4A34"/>
+      <path d="M0 -40L38 6H-38Z" fill="#136048"/>
+      <path d="M0 -14L46 42H-46Z" fill="#188060"/>
+      <path d="M0 -64L12 -42H-12Z M0 -40L16 -22H-16Z M0 -14L22 8H-22Z" fill="#FFFFFF" opacity="0.9"/>
+    </g>
+    <g id="immeuble">
+      <rect width="100" height="300" fill="#0C1238"/>
+      <g fill="#FFD060"><rect x="12" y="20" width="14" height="18"/><rect x="40" y="20" width="14" height="18"/><rect x="68" y="20" width="14" height="18"/><rect x="12" y="60" width="14" height="18"/><rect x="68" y="60" width="14" height="18"/><rect x="40" y="100" width="14" height="18"/><rect x="12" y="140" width="14" height="18"/><rect x="68" y="140" width="14" height="18"/><rect x="40" y="180" width="14" height="18"/></g>
+    </g>
+  </defs>
+
+  <!-- CIEL -->
+  <rect width="1280" height="460" fill="url(#ciel)"/>
+  <g fill="#FFFFFF" opacity="0.8">
+    <circle cx="90" cy="60" r="2"/><circle cx="260" cy="30" r="1.6"/><circle cx="420" cy="90" r="1.8"/><circle cx="610" cy="40" r="2"/><circle cx="780" cy="76" r="1.6"/><circle cx="960" cy="34" r="2"/><circle cx="1120" cy="86" r="1.6"/><circle cx="1230" cy="40" r="2"/><circle cx="180" cy="130" r="1.4"/><circle cx="540" cy="140" r="1.4"/><circle cx="1040" cy="140" r="1.4"/>
+  </g>
+  <circle cx="1100" cy="90" r="34" fill="#FFF6D0" opacity="0.9"/>
+  <circle cx="1100" cy="90" r="70" fill="url(#lampe)"/>
+  <!-- SILHOUETTE DE LA VILLE -->
+  <use href="#immeuble" x="0" y="120"/><use href="#immeuble" x="104" y="170"/><use href="#immeuble" x="210" y="90"/><use href="#immeuble" x="316" y="150"/>
+  <use href="#immeuble" x="960" y="110"/><use href="#immeuble" x="1062" y="160"/><use href="#immeuble" x="1168" y="100"/>
+  <rect x="0" y="380" width="1280" height="90" fill="#0C1238"/>
+
+  <!-- NEIGE / TROTTOIR -->
+  <rect y="300" width="1280" height="170" fill="url(#neige)"/>
+  <rect y="440" width="1280" height="22" fill="#B8C6E8"/>
+  <rect y="436" width="1280" height="6" fill="#FFFFFF"/>
+  <path d="M0 452Q200 430 420 450T860 446T1280 450V470H0Z" fill="#E4ECFF"/>
+
+  <!-- ROUTE -->
+  <rect y="462" width="1280" height="258" fill="url(#route)"/>
+  <g fill="#F4F1EA" opacity="0.85">
+    <rect x="10" y="582" width="70" height="8" rx="3"/><rect x="170" y="582" width="70" height="8" rx="3"/><rect x="330" y="582" width="70" height="8" rx="3"/><rect x="490" y="582" width="70" height="8" rx="3"/><rect x="650" y="582" width="70" height="8" rx="3"/><rect x="810" y="582" width="70" height="8" rx="3"/><rect x="970" y="582" width="70" height="8" rx="3"/><rect x="1130" y="582" width="70" height="8" rx="3"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.18">
+    <path d="M100 640Q300 626 520 646T980 640T1280 652V672H0V650Z"/>
+    <path d="M0 500Q260 490 560 506T1280 498V514H0Z"/>
+  </g>
+  <!-- plaques de verglas -->
+  <g fill="#9FD0FF" opacity="0.18">
+    <ellipse cx="300" cy="640" rx="110" ry="16"/><ellipse cx="800" cy="520" rx="140" ry="12"/><ellipse cx="1080" cy="660" rx="100" ry="14"/>
+  </g>
+
+  <!-- LE BAR -->
+  <g>
+    <rect x="388" y="30" width="560" height="268" fill="#2A1218"/>
+    <rect x="396" y="38" width="544" height="256" fill="url(#brique)"/>
+    <g stroke="#2A1218" stroke-opacity="0.5" stroke-width="2">
+      <path d="M396 62H940 M396 86H940 M396 110H940 M396 134H940 M396 158H940 M396 182H940 M396 206H940 M396 230H940 M396 254H940 M396 278H940"/>
+    </g>
+    <path d="M370 40Q400 4 440 20H900Q940 4 966 40V50H370Z" fill="#F4F8FF"/>
+    <rect x="370" y="44" width="596" height="14" fill="#FFFFFF"/>
+    <path d="M380 58H956V66H380Z" fill="#2A1218" opacity="0.5"/>
+    <!-- enseigne néon -->
+    <ellipse cx="668" cy="100" rx="200" ry="70" fill="url(#neon)"/>
+    <rect x="570" y="76" width="196" height="52" rx="8" fill="#1B0A22" stroke="#FF4FA8" stroke-width="3"/>
+    <g fill="none" stroke="#FF8AC8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M598 92V114 M598 92H612Q620 92 620 98Q620 103 612 103H598 M598 103H614Q622 103 622 109Q622 114 614 114H598"/>
+      <path d="M636 114L648 92L660 114 M640 108H656"/>
+      <path d="M678 114V92H694Q702 92 702 98Q702 104 694 104H678 M692 104L704 114"/>
+    </g>
+    <g fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+      <path d="M598 92V114 M598 92H612Q620 92 620 98Q620 103 612 103H598 M598 103H614Q622 103 622 109Q622 114 614 114H598"/>
+      <path d="M636 114L648 92L660 114 M640 108H656"/>
+      <path d="M678 114V92H694Q702 92 702 98Q702 104 694 104H678 M692 104L704 114"/>
+    </g>
+    <!-- fenêtres -->
+    <g>
+      <rect x="428" y="170" width="116" height="84" fill="#2A1218"/><rect x="434" y="176" width="104" height="72" fill="url(#vitre)"/>
+      <path d="M486 176V248 M434 212H538" stroke="#2A1218" stroke-width="4"/>
+      <rect x="792" y="170" width="116" height="84" fill="#2A1218"/><rect x="798" y="176" width="104" height="72" fill="url(#vitre)"/>
+      <path d="M850 176V248 M798 212H902" stroke="#2A1218" stroke-width="4"/>
+      <ellipse cx="486" cy="222" rx="110" ry="80" fill="url(#lampe)"/><ellipse cx="850" cy="222" rx="110" ry="80" fill="url(#lampe)"/>
+      <!-- silhouettes de clients -->
+      <g fill="#6A2A1A" opacity="0.8"><circle cx="460" cy="214" r="9"/><rect x="450" y="222" width="20" height="26" rx="6"/><circle cx="512" cy="220" r="9"/><rect x="502" y="228" width="20" height="20" rx="6"/></g>
+    </g>
+    <!-- porte -->
+    <rect x="620" y="164" width="96" height="136" fill="#2A1218"/>
+    <rect x="626" y="170" width="84" height="130" fill="#7A4A26"/>
+    <rect x="636" y="180" width="64" height="50" fill="#4A2C1A"/><rect x="636" y="240" width="64" height="50" fill="#4A2C1A"/>
+    <circle cx="696" cy="236" r="5" fill="#F5C842"/>
+    <ellipse cx="668" cy="304" rx="110" ry="20" fill="url(#lampe)"/>
+    <path d="M590 298L746 298L760 312H576Z" fill="#E4ECFF"/>
+  </g>
+
+  <!-- LAMPADAIRES -->
+  <g>
+    <ellipse cx="240" cy="300" rx="190" ry="250" fill="url(#lampe)"/>
+    <ellipse cx="1048" cy="300" rx="190" ry="250" fill="url(#lampe)"/>
+    <rect x="236" y="256" width="8" height="190" fill="#1B1F3B"/><path d="M226 258H254L248 240H232Z" fill="#1B1F3B"/><rect x="232" y="246" width="16" height="12" fill="#FFF2B8"/>
+    <rect x="1044" y="256" width="8" height="190" fill="#1B1F3B"/><path d="M1034 258H1062L1056 240H1040Z" fill="#1B1F3B"/><rect x="1040" y="246" width="16" height="12" fill="#FFF2B8"/>
+  </g>
+
+  <!-- SAPINS -->
+  <use href="#sapin" x="64" y="360"/><use href="#sapin" x="1214" y="366"/><use href="#sapin" x="140" y="380" transform="translate(0 0)" opacity="0"/>
+
+  <!-- LA VOITURE -->
+  <g>
+    <ellipse cx="1040" cy="620" rx="124" ry="14" fill="#000" opacity="0.4"/>
+    <path d="M940 590Q942 560 972 556L1016 530Q1040 518 1076 520Q1108 522 1122 548L1140 566Q1148 580 1144 606H940Z" fill="url(#voiture)"/>
+    <path d="M1000 556L1030 534Q1042 528 1070 528Q1090 530 1100 548L1108 556Z" fill="#1B2440"/>
+    <path d="M1010 556L1034 538H1060V556Z" fill="#6A7FA8" opacity="0.8"/>
+    <path d="M1066 540H1086L1098 556H1066Z" fill="#6A7FA8" opacity="0.8"/>
+    <path d="M944 592H1142" stroke="#2A3450" stroke-width="3"/>
+    <rect x="1134" y="574" width="12" height="14" rx="3" fill="#FFF2B8"/>
+    <rect x="940" y="576" width="10" height="12" rx="3" fill="#C9302C"/>
+    <circle cx="988" cy="608" r="20" fill="#14182C"/><circle cx="988" cy="608" r="10" fill="#9AA4B0"/>
+    <circle cx="1098" cy="608" r="20" fill="#14182C"/><circle cx="1098" cy="608" r="10" fill="#9AA4B0"/>
+    <path d="M944 590Q950 566 972 560" stroke="#FFFFFF" stroke-width="3" fill="none" opacity="0.5"/>
+    <path d="M950 548Q1040 520 1130 552V560H950Z" fill="#FFFFFF" opacity="0.92"/>
+    <ellipse cx="1190" cy="584" rx="80" ry="36" fill="url(#lampe)"/>
+  </g>
+</svg>

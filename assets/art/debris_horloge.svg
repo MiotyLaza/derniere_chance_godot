@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140">
+  <defs>
+    <radialGradient id="f" cx="0.4" cy="0.35" r="0.8"><stop offset="0" stop-color="#FFFBEF"/><stop offset="1" stop-color="#CFCBE4"/></radialGradient>
+  </defs>
+  <circle cx="70" cy="70" r="64" fill="#F5C842"/>
+  <circle cx="70" cy="70" r="64" fill="none" stroke="#B8861C" stroke-width="4"/>
+  <circle cx="70" cy="70" r="54" fill="url(#f)"/>
+  <g stroke="#1B1F3B" stroke-width="4" stroke-linecap="round">
+    <path d="M70 22V32 M70 108V118 M22 70H32 M108 70H118"/>
+  </g>
+  <g stroke="#1B1F3B" stroke-width="2" opacity="0.6" stroke-linecap="round">
+    <path d="M94 28L89 36 M112 46L104 51 M112 94L104 89 M94 112L89 104 M46 112L51 104 M28 94L36 89 M28 46L36 51 M46 28L51 36"/>
+  </g>
+  <path d="M70 70L70 36" stroke="#1B1F3B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M70 70L96 84" stroke="#1B1F3B" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="70" cy="70" r="6" fill="#B3243B"/>
+  <path d="M78 22L64 52L84 62L62 96L74 124" stroke="#FFFFFF" stroke-width="3" fill="none" opacity="0.9"/>
+  <path d="M78 22L64 52L84 62L62 96L74 124" stroke="#F5C842" stroke-width="1.5" fill="none"/>
+</svg>

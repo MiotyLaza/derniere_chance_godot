@@ -149,8 +149,8 @@ func _creer_environnement() -> void:
 
 func _creer_sprites() -> void:
 	_porte = Sprite2D.new()
-	_porte.texture = preload("res://assets/sprites/porte_rouge.png")
-	_porte.scale = Vector2(4, 4)
+	_porte.texture = preload("res://assets/art/porte_rouge.svg")
+	_porte.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	_porte.position = Vector2(1195, 292)
 	add_child(_porte)
 
@@ -391,7 +391,7 @@ func _lancer_illusion() -> void:
 	_ill_duree = 1.5 - 0.06 * _nb_ill
 	var k := _nb_ill
 	_nb_ill += 1
-	_prochain += INTERVALLE
+	_prochain += INTERVALLE * (0.8 if GameState.a_drapeau("bouteille_prise") else 1.0)  # la bouteille de Vyrelle affaiblit Eldrion
 	# Plus on avance, plus l'illusion est proche et le ravin large.
 	var distance := 430.0 - 75.0 * k
 	var x := _pos.x + distance

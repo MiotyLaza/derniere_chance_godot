@@ -76,5 +76,10 @@ func _taxi() -> void:
 	_boutons.get_parent().queue_free()
 	GameState.ui_ouverte = false
 	var avec_etoiles := GameState.etoiles_total >= 12
+	# Aeliora commente la façon dont Eldrion a joué (honnêteté, ruses).
+	if GameState.confiance >= 2:
+		await Dialogue.jouer("fin_bilan_haute")
+	elif GameState.confiance < 0:
+		await Dialogue.jouer("fin_bilan_basse")
 	await Dialogue.jouer("fin_bonne_etoiles" if avec_etoiles else "fin_bonne")
 	Transition.aller_vers("res://scenes/ecran_fin.tscn", 1.2, "notification")

@@ -4,13 +4,13 @@
 [ext_resource type="PackedScene" path="res://scenes/joueur.tscn" id="2"]
 [ext_resource type="PackedScene" path="res://scenes/pnj.tscn" id="3"]
 [ext_resource type="PackedScene" path="res://scenes/sortie.tscn" id="4"]
-[ext_resource type="Texture2D" path="res://assets/sprites/decor_couloir.png" id="5"]
-[ext_resource type="Texture2D" path="res://assets/sprites/porte_ambre.png" id="6"]
-[ext_resource type="Texture2D" path="res://assets/sprites/porte_verte.png" id="7"]
-[ext_resource type="Texture2D" path="res://assets/sprites/porte_rouge.png" id="8"]
-[ext_resource type="Texture2D" path="res://assets/sprites/porte_doree.png" id="9"]
-[ext_resource type="Texture2D" path="res://assets/sprites/comptoir.png" id="10"]
-[ext_resource type="Texture2D" path="res://assets/sprites/coton.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/art/couloir.svg" id="5"]
+[ext_resource type="Texture2D" path="res://assets/art/porte_ambre.svg" id="6"]
+[ext_resource type="Texture2D" path="res://assets/art/porte_verte.svg" id="7"]
+[ext_resource type="Texture2D" path="res://assets/art/porte_rouge.svg" id="8"]
+[ext_resource type="Texture2D" path="res://assets/art/porte_doree.svg" id="9"]
+[ext_resource type="Texture2D" path="res://assets/art/comptoir.svg" id="10"]
+[ext_resource type="Texture2D" path="res://assets/art/coton.svg" id="11"]
 
 [node name="LieuCouloir" type="Node2D"]
 script = ExtResource("1")
@@ -31,7 +31,8 @@ couleur_lumiere = Color(1, 0.54, 0.29, 1)
 energie_lumiere = 0.95
 glow = 0.8
 vignette = 0.5
-particules = "braises"
+particules = "aucune"
+fx = "couloir"
 
 [node name="Depart" type="Marker2D" parent="."]
 position = Vector2(160, 380)
@@ -49,6 +50,7 @@ position = Vector2(700, 340)
 perso = "sylmara"
 regard = "gauche"
 libelle = "Sylmara"
+errance = 60.0
 dialogue_id = "porte3_illusion_femme"
 
 [node name="Joueur" parent="." instance=ExtResource("2")]

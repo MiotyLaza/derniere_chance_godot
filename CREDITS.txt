@@ -1,4 +1,4 @@
-DERNIÈRE TOURNÉE — CRÉDITS (v3)
+DERNIÈRE TOURNÉE — CRÉDITS (v4)
 
 Jeu : Godot 4 (GDScript), licence MIT — https://godotengine.org
 
@@ -21,8 +21,14 @@ Personnages (v3)
 - Animations : respiration, flottement, balancement, battement d'ailes, salut
   et marche animés par scripts/personnage_sprite.gd.
 
-Décors, objets, portes et interface : originaux, générés par script
-(tools/gen_props.py, gen_decors.py).
+Décors, portes, comptoir et illustrations du prologue (v4) : images
+vectorielles SVG originales dessinées à la main (assets/art/*.svg) : limbes,
+taverne, salon, couloir, trottoir, portes, débris flottants, plans du prologue.
+Elles sont animées dans le jeu par scripts/fx_lieu.gd (tourbillon, débris,
+rayons, brume, braises, déchirures) et par shaders/film.gdshader (grain,
+vignette, aberration chromatique, glitch). Aucun décor n'est dessiné par script.
+Petits objets de minijeux (pièce, verre, bonbon, cristal...) : sprites PNG
+d'origine (assets/sprites/).
 
 Sons et ambiances (v1) : originaux, synthétisés par script (tools/gen_sfx.py).
 

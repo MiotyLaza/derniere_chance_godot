@@ -83,6 +83,10 @@ void fragment() {
 ## Vrai tant que l'animation procédurale est active.
 var actif := true
 var direction := "bas"
+## Inclinaison supplémentaire (radians) : le joueur penche dans le sens de la course.
+var inclinaison := 0.0
+## Écrasement ponctuel (0 à 1) : le corps s'aplatit puis reprend sa forme.
+var ecrasement := 0.0
 
 var _profil: Dictionary = {}
 var _temps := 0.0
@@ -217,13 +221,15 @@ func _process(delta: float) -> void:
 	if _marche and _colonne != 0:
 		dy -= 2.0
 	# Balancement très léger autour des pieds.
-	rotation = balance * sin((_temps / (periode * 1.7)) * TAU + _phase)
+	rotation = balance * sin((_temps / (periode * 1.7)) * TAU + _phase) + inclinaison
 	# Saut de salut : contraction puis extension.
 	if _salut > 0.0:
 		var hop := sin((1.0 - _salut) * PI)
 		dy -= 7.0 * hop
 		sy *= 1.0 + 0.07 * hop
 		sx *= 1.0 - 0.035 * hop
+	sx *= 1.0 + 0.07 * ecrasement
+	sy *= 1.0 - 0.09 * ecrasement
 	scale = _echelle_base * Vector2(sx, sy)
 	offset = Vector2(0, -HAUTEUR_CASE / 2.0 + dy)
 

@@ -10,9 +10,9 @@ var _pret := false
 func _ready() -> void:
 	RenderingServer.set_default_clear_color(Color("0E1A3A"))
 	var fond := Sprite2D.new()
-	fond.texture = preload("res://assets/sprites/decor_trottoir.png")
+	fond.texture = preload("res://assets/art/trottoir.svg")
+	fond.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	fond.centered = false
-	fond.scale = Vector2(4, 4)
 	fond.modulate = Color(0.55, 0.6, 0.8)
 	add_child(fond)
 	var p := CPUParticles2D.new()
@@ -59,6 +59,15 @@ func _ready() -> void:
 		["", 30, Color.WHITE, POLICE_TEXTE],
 		["Cristaux d'âme : %d     Étoiles : %d" % [GameState.cristaux, GameState.etoiles_total], 28, Color("C5B0FF"), POLICE_TEXTE],
 		["", 30, Color.WHITE, POLICE_TEXTE],
+		["Tes choix", 40, Color("F5C842"), POLICE_TITRE],
+	]
+	var bilan := GameState.resume_choix()
+	if bilan.is_empty():
+		lignes.append(["Aucun choix marquant.", 24, Color("D9D6CC"), POLICE_TEXTE])
+	for ligne in bilan:
+		lignes.append([ligne, 24, Color("F4F1EA"), POLICE_TEXTE])
+	lignes.append_array([
+		["", 30, Color.WHITE, POLICE_TEXTE],
 		["Crédits", 44, Color("F5C842"), POLICE_TITRE],
 		["Scénario, conception, programmation, graphismes et sons", 26, Color("F4F1EA"), POLICE_TEXTE],
 		["Équipe Dernière Tournée", 26, Color.WHITE, POLICE_TEXTE],
@@ -69,7 +78,7 @@ func _ready() -> void:
 		["", 30, Color.WHITE, POLICE_TEXTE],
 		["Merci d'avoir joué.", 34, Color("F5C842"), POLICE_TITRE],
 		["Appuyez sur Entrée pour rejouer", 26, Color("F4F1EA"), POLICE_TEXTE],
-	]
+	])
 	for l in lignes:
 		var lab := Label.new()
 		lab.text = l[0]
