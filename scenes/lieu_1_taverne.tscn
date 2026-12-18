@@ -4,13 +4,13 @@
 [ext_resource type="PackedScene" path="res://scenes/joueur.tscn" id="2"]
 [ext_resource type="PackedScene" path="res://scenes/pnj.tscn" id="3"]
 [ext_resource type="PackedScene" path="res://scenes/sortie.tscn" id="4"]
-[ext_resource type="Texture2D" path="res://assets/sprites/decor_taverne.png" id="5"]
-[ext_resource type="Texture2D" path="res://assets/sprites/porte_ambre.png" id="6"]
-[ext_resource type="Texture2D" path="res://assets/sprites/porte_verte.png" id="7"]
-[ext_resource type="Texture2D" path="res://assets/sprites/porte_rouge.png" id="8"]
-[ext_resource type="Texture2D" path="res://assets/sprites/porte_doree.png" id="9"]
-[ext_resource type="Texture2D" path="res://assets/sprites/comptoir.png" id="10"]
-[ext_resource type="Texture2D" path="res://assets/sprites/coton.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/art/taverne.svg" id="5"]
+[ext_resource type="Texture2D" path="res://assets/art/porte_ambre.svg" id="6"]
+[ext_resource type="Texture2D" path="res://assets/art/porte_verte.svg" id="7"]
+[ext_resource type="Texture2D" path="res://assets/art/porte_rouge.svg" id="8"]
+[ext_resource type="Texture2D" path="res://assets/art/porte_doree.svg" id="9"]
+[ext_resource type="Texture2D" path="res://assets/art/comptoir.svg" id="10"]
+[ext_resource type="Texture2D" path="res://assets/art/coton.svg" id="11"]
 
 [ext_resource type="Script" path="res://scripts/interactif.gd" id="12"]
 
@@ -34,6 +34,7 @@ energie_lumiere = 0.9
 glow = 0.8
 vignette = 0.4
 particules = "braises"
+fx = "taverne"
 
 [node name="Depart" type="Marker2D" parent="."]
 position = Vector2(640, 580)
@@ -52,6 +53,7 @@ position = Vector2(640, 276)
 perso = "vyrelle"
 regard = "bas"
 libelle = "Vyrelle"
+errance = 36.0
 dialogue_id = "porte1_vyrelle"
 
 [node name="Coton" type="Area2D" parent="." groups=["apres_victoire"]]
@@ -59,7 +61,7 @@ position = Vector2(900, 200)
 script = ExtResource("12")
 libelle = "Coton"
 icone = ExtResource("11")
-echelle = 4.0
+echelle = 1.0
 rayon = 40.0
 decalage_invite = Vector2(0, -80)
 

@@ -30,6 +30,8 @@ func _ready() -> void:
 		var s := Sprite2D.new()
 		s.texture = icone
 		s.scale = Vector2(echelle, echelle)
+		if echelle <= 1.5:
+			s.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS  # image vectorielle : filtrage doux
 		s.position = Vector2(0, -icone.get_height() * echelle / 2.0)
 		add_child(s)
 	set_process(false)

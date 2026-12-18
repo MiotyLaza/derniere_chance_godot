@@ -1,5 +1,5 @@
 extends Node2D
-## Écran titre : « Dernière Tournée ». Entrée lance l'intro de l'accident puis la salle blanche.
+## Écran titre : « Dernière Tournée ». Entrée lance le prologue animé (scenes/prologue.tscn) puis la salle blanche.
 
 const POLICE_TITRE: Font = preload("res://assets/fonts/Cinzel.ttf")
 const POLICE_TEXTE: Font = preload("res://assets/fonts/Lato-Bold.ttf")
@@ -8,16 +8,23 @@ var _titre: Label
 var _invite: Label
 var _lance := false
 var _couche: CanvasLayer
+var _fond: Sprite2D
 
 
 func _ready() -> void:
 	GameState.reinitialiser()
 	RenderingServer.set_default_clear_color(Color("0E1A3A"))
 	var fond := Sprite2D.new()
-	fond.texture = preload("res://assets/sprites/decor_titre.png")
-	fond.centered = false
-	fond.scale = Vector2(4, 4)
+	fond.texture = preload("res://assets/art/trottoir.svg")
+	fond.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
+	fond.centered = true
+	fond.position = Vector2(640, 360)
 	add_child(fond)
+	_fond = fond
+	# Lent travelling avant sur le bar.
+	var tw_fond := create_tween().set_loops()
+	tw_fond.tween_property(fond, "scale", Vector2(1.06, 1.06), 9.0).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	tw_fond.tween_property(fond, "scale", Vector2(1.0, 1.0), 9.0).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 	# Neige
 	var p := CPUParticles2D.new()
 	p.emission_shape = CPUParticles2D.EMISSION_SHAPE_RECTANGLE
@@ -78,7 +85,7 @@ func _ready() -> void:
 	_titre.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_couche.add_child(_titre)
 	_titre.set_anchors_and_offsets_preset(Control.PRESET_TOP_WIDE)
-	_titre.offset_top = 64
+	_titre.offset_top = 330
 	_titre.modulate.a = 0.0
 	create_tween().tween_property(_titre, "modulate:a", 1.0, 1.6)
 
@@ -90,7 +97,7 @@ func _ready() -> void:
 	sous.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_couche.add_child(sous)
 	sous.set_anchors_and_offsets_preset(Control.PRESET_TOP_WIDE)
-	sous.offset_top = 190
+	sous.offset_top = 462
 
 	_invite = Label.new()
 	_invite.text = "Appuyez sur Entrée"
@@ -102,7 +109,7 @@ func _ready() -> void:
 	_invite.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_couche.add_child(_invite)
 	_invite.set_anchors_and_offsets_preset(Control.PRESET_CENTER_BOTTOM)
-	_invite.offset_top = -170
+	_invite.offset_top = -112
 	_invite.offset_left = -400
 	_invite.offset_right = 400
 
@@ -128,17 +135,5 @@ func _intro() -> void:
 	create_tween().tween_property(_titre, "modulate:a", 0.0, 0.6)
 	_invite.visible = false
 	await get_tree().create_timer(0.7).timeout
-	await Dialogue.jouer("intro_accident")
-	# Éblouissement des phares, puis le silence.
-	Sfx.jouer("klaxon")
-	var flash := ColorRect.new()
-	flash.color = Color(1, 1, 0.92, 1)
-	_couche.add_child(flash)
-	flash.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	flash.modulate.a = 0.0
-	var tw := create_tween()
-	tw.tween_property(flash, "modulate:a", 1.0, 0.25)
-	await tw.finished
-	Sfx.jouer("grave")
-	GameState.point_arrivee = "Depart"
-	Transition.aller_vers("res://scenes/carte.tscn", 1.0, "")
+	# Prologue animé (bande-annonce) : l'accident, puis l'arrivée dans les Limbes.
+	Transition.aller_vers("res://scenes/prologue.tscn", 0.9, "")

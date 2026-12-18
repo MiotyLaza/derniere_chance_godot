@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="mur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07140F"/>
+      <stop offset="1" stop-color="#14382A"/>
+    </linearGradient>
+    <linearGradient id="miroir" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B2A4A"/>
+      <stop offset="0.5" stop-color="#2E4A7A"/>
+      <stop offset="1" stop-color="#16213A"/>
+    </linearGradient>
+    <linearGradient id="or" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE98A"/>
+      <stop offset="0.5" stop-color="#F5C842"/>
+      <stop offset="1" stop-color="#8A6416"/>
+    </linearGradient>
+    <linearGradient id="tapis" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F4A34"/>
+      <stop offset="1" stop-color="#0A3024"/>
+    </linearGradient>
+    <linearGradient id="feutre" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F9468"/>
+      <stop offset="1" stop-color="#0F6A48"/>
+    </linearGradient>
+    <linearGradient id="acajou" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A3A1E"/>
+      <stop offset="1" stop-color="#3A1A0C"/>
+    </linearGradient>
+    <radialGradient id="lueur" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE49A" stop-opacity="0.75"/>
+      <stop offset="0.5" stop-color="#F5C842" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#F5C842" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE49A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFE49A" stop-opacity="0"/>
+    </radialGradient>
+    <g id="lustre">
+      <path d="M0 -60V-4" stroke="#8A6416" stroke-width="4"/>
+      <path d="M-52 20L-30 -2H30L52 20L26 30H-26Z" fill="#14100A"/>
+      <path d="M-52 20L-30 -2H30L52 20" fill="none" stroke="#F5C842" stroke-width="3"/>
+      <g fill="#FFF2B8">
+        <path d="M-44 14l4 -16 4 16z"/><path d="M-20 12l4 -18 4 18z"/><path d="M-2 10l4 -20 4 20z" transform="translate(-2 0)"/><path d="M16 12l4 -18 4 18z"/><path d="M40 14l4 -16 4 16z"/>
+      </g>
+      <g stroke="#F5C842" stroke-width="2" opacity="0.8"><path d="M-40 30V52 M-20 30V60 M0 30V68 M20 30V60 M40 30V52"/></g>
+      <g fill="#FFFFFF" opacity="0.9"><circle cx="-40" cy="54" r="4"/><circle cx="-20" cy="62" r="4"/><circle cx="0" cy="70" r="5"/><circle cx="20" cy="62" r="4"/><circle cx="40" cy="54" r="4"/></g>
+    </g>
+    <g id="panneau">
+      <rect x="0" y="0" width="86" height="140" rx="6" fill="#B8861C"/>
+      <rect x="6" y="6" width="74" height="128" rx="4" fill="url(#miroir)"/>
+      <path d="M10 130L50 10H70L30 130Z" fill="#FFFFFF" opacity="0.12"/>
+      <path d="M44 130L70 56H78L52 130Z" fill="#FFFFFF" opacity="0.08"/>
+    </g>
+  </defs>
+
+  <!-- ===== MUR ===== -->
+  <rect width="1280" height="200" fill="url(#mur)"/>
+  <g>
+    <use href="#panneau" x="14" y="26"/><use href="#panneau" x="118" y="26"/><use href="#panneau" x="222" y="26"/><use href="#panneau" x="326" y="26"/><use href="#panneau" x="430" y="26"/><use href="#panneau" x="534" y="26"/><use href="#panneau" x="638" y="26"/><use href="#panneau" x="742" y="26"/><use href="#panneau" x="846" y="26"/><use href="#panneau" x="950" y="26"/><use href="#panneau" x="1054" y="26"/><use href="#panneau" x="1158" y="26"/>
+  </g>
+  <rect x="0" y="176" width="1280" height="24" fill="url(#or)"/>
+  <rect x="0" y="176" width="1280" height="3" fill="#FFF6C8"/>
+  <rect x="0" y="200" width="1280" height="10" fill="#000" opacity="0.4"/>
+
+  <!-- ===== SOL ===== -->
+  <rect y="196" width="1280" height="524" fill="url(#tapis)"/>
+  <g stroke="#F5C842" stroke-width="2" opacity="0.14" fill="none">
+    <path d="M0 260L80 220L160 260L80 300Z M160 260L240 220L320 260L240 300Z M320 260L400 220L480 260L400 300Z M480 260L560 220L640 260L560 300Z M640 260L720 220L800 260L720 300Z M800 260L880 220L960 260L880 300Z M960 260L1040 220L1120 260L1040 300Z M1120 260L1200 220L1280 260L1200 300Z"/>
+    <path d="M80 340L160 300L240 340L160 380Z M240 340L320 300L400 340L320 380Z M400 340L480 300L560 340L480 380Z M560 340L640 300L720 340L640 380Z M720 340L800 300L880 340L800 380Z M880 340L960 300L1040 340L960 380Z M1040 340L1120 300L1200 340L1120 380Z"/>
+    <path d="M0 420L80 380L160 420L80 460Z M160 420L240 380L320 420L240 460Z M320 420L400 380L480 420L400 460Z M480 420L560 380L640 420L560 460Z M640 420L720 380L800 420L720 460Z M800 420L880 380L960 420L880 460Z M960 420L1040 380L1120 420L1040 460Z M1120 420L1200 380L1280 420L1200 460Z"/>
+    <path d="M80 500L160 460L240 500L160 540Z M240 500L320 460L400 500L320 540Z M400 500L480 460L560 500L480 540Z M560 500L640 460L720 500L640 540Z M720 500L800 460L880 500L800 540Z M880 500L960 460L1040 500L960 540Z M1040 500L1120 460L1200 500L1120 540Z"/>
+    <path d="M0 580L80 540L160 580L80 620Z M160 580L240 540L320 580L240 620Z M320 580L400 540L480 580L400 620Z M480 580L560 540L640 580L560 620Z M640 580L720 540L800 580L720 620Z M800 580L880 540L960 580L880 620Z M960 580L1040 540L1120 580L1040 620Z M1120 580L1200 540L1280 580L1200 620Z"/>
+    <path d="M80 660L160 620L240 660L160 700Z M240 660L320 620L400 660L320 700Z M400 660L480 620L560 660L480 700Z M560 660L640 620L720 660L640 700Z M720 660L800 620L880 660L800 700Z M880 660L960 620L1040 660L960 700Z M1040 660L1120 620L1200 660L1120 700Z"/>
+  </g>
+  <ellipse cx="640" cy="420" rx="620" ry="260" fill="url(#spot)"/>
+
+  <!-- ===== LUSTRES ===== -->
+  <g>
+    <ellipse cx="240" cy="90" rx="190" ry="190" fill="url(#lueur)"/>
+    <ellipse cx="640" cy="90" rx="190" ry="190" fill="url(#lueur)"/>
+    <ellipse cx="1040" cy="90" rx="190" ry="190" fill="url(#lueur)"/>
+    <use href="#lustre" x="240" y="62"/><use href="#lustre" x="640" y="62"/><use href="#lustre" x="1040" y="62"/>
+  </g>
+
+  <!-- ===== TABLE CENTRALE ===== -->
+  <g>
+    <ellipse cx="640" cy="432" rx="236" ry="22" fill="#000" opacity="0.4"/>
+    <rect x="436" y="392" width="408" height="30" fill="url(#acajou)"/>
+    <rect x="450" y="414" width="16" height="22" fill="#2A1008"/><rect x="814" y="414" width="16" height="22" fill="#2A1008"/>
+    <rect x="428" y="324" width="424" height="76" rx="12" fill="url(#acajou)"/>
+    <rect x="440" y="330" width="400" height="62" rx="8" fill="url(#feutre)"/>
+    <rect x="440" y="330" width="400" height="62" rx="8" fill="none" stroke="#F5C842" stroke-width="2" opacity="0.6"/>
+    <!-- pièces d'or -->
+    <g>
+      <ellipse cx="560" cy="360" rx="14" ry="6" fill="#F5C842"/><ellipse cx="574" cy="355" rx="14" ry="6" fill="#FFE98A"/><ellipse cx="588" cy="361" rx="14" ry="6" fill="#F5C842"/><ellipse cx="566" cy="350" rx="14" ry="6" fill="#FFE98A"/><ellipse cx="582" cy="346" rx="14" ry="6" fill="#F5C842"/>
+      <ellipse cx="760" cy="362" rx="14" ry="6" fill="#F5C842"/><ellipse cx="774" cy="357" rx="14" ry="6" fill="#FFE98A"/><ellipse cx="750" cy="352" rx="14" ry="6" fill="#F5C842"/>
+      <ellipse cx="660" cy="372" rx="12" ry="5" fill="#FFE98A"/><ellipse cx="672" cy="368" rx="12" ry="5" fill="#F5C842"/>
+    </g>
+    <ellipse cx="660" cy="350" rx="260" ry="40" fill="url(#spot)"/>
+  </g>
+
+  <!-- ===== TABLES LATÉRALES ===== -->
+  <g>
+    <ellipse cx="195" cy="560" rx="140" ry="18" fill="#000" opacity="0.4"/>
+    <rect x="80" y="528" width="230" height="30" fill="url(#acajou)"/>
+    <rect x="62" y="462" width="262" height="74" rx="12" fill="url(#acajou)"/>
+    <rect x="74" y="468" width="238" height="60" rx="8" fill="url(#feutre)"/>
+    <circle cx="150" cy="498" r="14" fill="#C9302C"/><circle cx="150" cy="498" r="9" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="240" cy="496" r="14" fill="#1B1F3B"/><circle cx="240" cy="496" r="9" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4 3"/>
+    <rect x="186" y="486" width="20" height="28" rx="2" fill="#F4F1EA" transform="rotate(-12 196 500)"/>
+  </g>
+  <g>
+    <ellipse cx="1093" cy="560" rx="140" ry="18" fill="#000" opacity="0.4"/>
+    <rect x="978" y="528" width="230" height="30" fill="url(#acajou)"/>
+    <rect x="960" y="462" width="262" height="74" rx="12" fill="url(#acajou)"/>
+    <rect x="972" y="468" width="238" height="60" rx="8" fill="url(#feutre)"/>
+    <circle cx="1040" cy="498" r="14" fill="#F4F1EA"/><circle cx="1040" cy="498" r="9" fill="none" stroke="#C9302C" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="1140" cy="496" r="14" fill="#C9302C"/><circle cx="1140" cy="496" r="9" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4 3"/>
+    <ellipse cx="1090" cy="504" rx="14" ry="6" fill="#F5C842"/><ellipse cx="1100" cy="499" rx="14" ry="6" fill="#FFE98A"/>
+  </g>
+
+  <!-- ===== TAPIS ROUGE DE SORTIE ===== -->
+  <rect x="544" y="690" width="196" height="30" rx="4" fill="#8E1F2E"/>
+  <rect x="552" y="696" width="180" height="24" rx="3" fill="none" stroke="#F5C842" stroke-width="3" opacity="0.85"/>
+  <g stroke="#F5C842" stroke-width="2" opacity="0.7"><path d="M580 700V720 M610 700V720 M640 700V720 M670 700V720 M700 700V720"/></g>
+</svg>

@@ -9,7 +9,10 @@ extends Area2D
 ## dialogue_bloque   : dialogue joué quand le drapeau manque (sinon message_bloque)
 ## dialogue_objet    : dialogue joué quand l'objet manque
 ## apparait_si       : la porte n'existe qu'une fois ce drapeau posé (porte dorée)
-## texture_porte     : image de la porte (affichée à l'échelle x4, pieds sur l'origine)
+## texture_porte     : image de la porte (pieds sur l'origine), à l'échelle `echelle_porte`
+## echelle_porte     : 1 pour les portes vectorielles (SVG), 4 pour d'anciens sprites pixel
+## evenement_avant   : événement du lieu à jouer une seule fois avant de franchir la porte
+##                     (voir Lieu.evenement : c'est là que se posent les choix)
 
 @export_file("*.tscn") var destination := ""
 @export var point_arrivee := "Depart"
@@ -21,6 +24,8 @@ extends Area2D
 @export var message_bloque := "Ce passage est fermé pour le moment."
 @export var taille := Vector2(120, 90)
 @export var texture_porte: Texture2D
+@export var echelle_porte := 1.0
+@export var evenement_avant := ""
 @export var apparait_si := ""
 @export var lueur := Color(1, 1, 1)
 @export var son := "porte_bois"
@@ -30,6 +35,7 @@ extends Area2D
 var _sprite: Sprite2D
 var _lumiere: PointLight2D
 var _t := 0.0
+var _evenement_en_cours := false
 
 
 func _ready() -> void:
@@ -46,8 +52,9 @@ func _ready() -> void:
 	if texture_porte != null:
 		_sprite = Sprite2D.new()
 		_sprite.texture = texture_porte
-		_sprite.scale = Vector2(4, 4)
-		_sprite.position = Vector2(0, -texture_porte.get_height() * 2.0)
+		_sprite.scale = Vector2(echelle_porte, echelle_porte)
+		_sprite.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
+		_sprite.position = Vector2(0, -texture_porte.get_height() * echelle_porte / 2.0)
 		add_child(_sprite)
 	if apparait_si != "":
 		GameState.drapeau_pose.connect(_on_drapeau)
@@ -102,6 +109,15 @@ func _on_body_entered(corps: Node2D) -> void:
 	if destination == "":
 		Dialogue.dire("", "Ce lieu reste à construire.")
 		return
+	if evenement_avant != "" and not GameState.a_drapeau("evt_" + evenement_avant):
+		if _evenement_en_cours:
+			return
+		_evenement_en_cours = true
+		GameState.poser_drapeau("evt_" + evenement_avant)
+		var scene := get_tree().current_scene
+		if scene != null and scene.has_method("evenement"):
+			await scene.evenement(evenement_avant)
+		_evenement_en_cours = false
 	GameState.point_arrivee = point_arrivee
 	Transition.aller_vers(destination, 0.4, son)
 

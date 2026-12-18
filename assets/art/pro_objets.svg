@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1A0E08"/><stop offset="1" stop-color="#3A1E10"/></linearGradient>
+    <linearGradient id="bois" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A5530"/><stop offset="1" stop-color="#3A2214"/></linearGradient>
+    <linearGradient id="whisky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC05A"/><stop offset="1" stop-color="#C8681A"/></linearGradient>
+    <linearGradient id="verre" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.12"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.4"/></linearGradient>
+    <linearGradient id="or" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF2B0"/><stop offset="0.5" stop-color="#F5C842"/><stop offset="1" stop-color="#9A6A16"/></linearGradient>
+    <radialGradient id="bokeh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFD58A" stop-opacity="0.55"/><stop offset="0.85" stop-color="#FFB040" stop-opacity="0.3"/><stop offset="1" stop-color="#FFB040" stop-opacity="0"/></radialGradient>
+    <radialGradient id="diam" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#E4F4FF" stop-opacity="0.6"/><stop offset="1" stop-color="#E4F4FF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="chaud" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFC060" stop-opacity="0.7"/><stop offset="1" stop-color="#FF8A30" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#fond)"/>
+  <!-- bokeh -->
+  <g>
+    <circle cx="120" cy="140" r="70" fill="url(#bokeh)"/><circle cx="330" cy="70" r="48" fill="url(#bokeh)"/><circle cx="560" cy="170" r="84" fill="url(#bokeh)"/><circle cx="900" cy="90" r="60" fill="url(#bokeh)"/><circle cx="1180" cy="190" r="96" fill="url(#bokeh)"/><circle cx="1420" cy="80" r="58" fill="url(#bokeh)"/><circle cx="1520" cy="280" r="70" fill="url(#bokeh)"/><circle cx="760" cy="300" r="44" fill="url(#bokeh)"/><circle cx="60" cy="380" r="52" fill="url(#bokeh)"/>
+  </g>
+  <!-- comptoir -->
+  <rect y="560" width="1600" height="340" fill="url(#bois)"/>
+  <rect y="560" width="1600" height="12" fill="#E0A25C" opacity="0.8"/>
+  <path d="M0 640Q400 620 800 640T1600 630 M0 740Q400 722 800 740T1600 730" stroke="#2A170C" stroke-width="4" fill="none" opacity="0.5"/>
+  <ellipse cx="800" cy="620" rx="800" ry="60" fill="url(#chaud)" opacity="0.7"/>
+
+  <!-- VERRE de whisky (gauche) -->
+  <g>
+    <ellipse cx="360" cy="690" rx="120" ry="24" fill="#000" opacity="0.45"/>
+    <path d="M270 360H450L436 650Q434 676 410 678H310Q286 676 284 650Z" fill="url(#verre)"/>
+    <path d="M276 470H444L436 650Q434 676 410 678H310Q286 676 284 650Z" fill="url(#whisky)" opacity="0.92"/>
+    <ellipse cx="360" cy="470" rx="84" ry="14" fill="#FFD890"/>
+    <path d="M296 380L312 640" stroke="#FFFFFF" stroke-width="8" opacity="0.5" stroke-linecap="round"/>
+    <rect x="316" y="520" width="52" height="52" rx="6" fill="#FFF2D0" opacity="0.5" transform="rotate(14 342 546)"/>
+    <ellipse cx="360" cy="360" rx="90" ry="14" fill="#FFFFFF" opacity="0.28"/>
+    <circle cx="360" cy="560" r="160" fill="url(#chaud)" opacity="0.5"/>
+  </g>
+  <!-- ALLIANCE (centre) -->
+  <g>
+    <ellipse cx="800" cy="690" rx="110" ry="18" fill="#000" opacity="0.45"/>
+    <ellipse cx="800" cy="640" rx="96" ry="58" fill="none" stroke="#9A6A16" stroke-width="30"/>
+    <ellipse cx="800" cy="636" rx="96" ry="58" fill="none" stroke="url(#or)" stroke-width="26"/>
+    <path d="M730 600Q800 574 870 600" stroke="#FFFFFF" stroke-width="6" fill="none" opacity="0.8" stroke-linecap="round"/>
+    <path d="M760 360L800 330L840 360L822 396H778Z" fill="#E4F4FF"/>
+    <path d="M760 360H840L822 396H778Z" fill="#BFE4FF"/>
+    <path d="M800 330L778 396M800 330L822 396M760 360L800 396M840 360L800 396" stroke="#FFFFFF" stroke-width="2" opacity="0.8"/>
+    <path d="M778 396H822L812 420H788Z" fill="url(#or)"/>
+    <path d="M788 420V580 M812 420V580" stroke="url(#or)" stroke-width="2" opacity="0"/>
+    <circle cx="800" cy="360" r="120" fill="url(#diam)"/>
+  </g>
+  <!-- CLÉS DE VOITURE (droite) -->
+  <g>
+    <ellipse cx="1240" cy="700" rx="150" ry="22" fill="#000" opacity="0.45"/>
+    <circle cx="1130" cy="560" r="42" fill="none" stroke="#B8C0D0" stroke-width="10"/>
+    <g transform="rotate(-18 1240 600)">
+      <rect x="1180" y="552" width="150" height="86" rx="26" fill="#1B1F3B"/>
+      <rect x="1180" y="552" width="150" height="86" rx="26" fill="none" stroke="#5A6490" stroke-width="4"/>
+      <circle cx="1230" cy="595" r="16" fill="#C9302C"/><circle cx="1230" cy="595" r="8" fill="#FF8A8A"/>
+      <rect x="1262" y="578" width="40" height="14" rx="4" fill="#5A6490"/><rect x="1262" y="600" width="40" height="14" rx="4" fill="#5A6490"/>
+      <path d="M1180 595L1130 590" stroke="#B8C0D0" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(26 1130 600)">
+      <path d="M1130 600H1070L1000 600V626H1030V612H1050V626H1070V612H1130Z" fill="#C8D0E0" transform="translate(110 22) rotate(70 1060 610)"/>
+    </g>
+    <circle cx="1240" cy="580" r="150" fill="url(#chaud)" opacity="0.45"/>
+  </g>
+</svg>

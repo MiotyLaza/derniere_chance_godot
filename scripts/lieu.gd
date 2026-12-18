@@ -38,6 +38,8 @@ extends Node2D
 @export var glow := 0.8
 @export var vignette := 0.35
 @export_enum("aucune", "neige", "braises", "poussiere") var particules := "aucune"
+## Effets animés propres au lieu (voir fx_lieu.gd).
+@export_enum("aucun", "limbes", "taverne", "salon", "couloir", "neige") var fx := "aucun"
 
 const POLICE_TITRE: Font = preload("res://assets/fonts/Cinzel.ttf")
 const POLICE_TEXTE: Font = preload("res://assets/fonts/Lato-Bold.ttf")
@@ -45,6 +47,12 @@ const POLICE_TEXTE: Font = preload("res://assets/fonts/Lato-Bold.ttf")
 static var _tex_lumiere: GradientTexture2D
 
 var joueur: Joueur
+## Lumières créées par le lieu (les effets les font vaciller).
+var lumieres_noeuds: Array[PointLight2D] = []
+var _camera: Camera2D
+var _film: ShaderMaterial
+var _tremblement := 0.0
+var _tremblement_force := 0.0
 var _hud_titre: Label
 var _hud_cristaux: Label
 var _hud_objets: HBoxContainer
@@ -55,7 +63,11 @@ func _ready() -> void:
 	RenderingServer.set_default_clear_color(couleur_fond)
 	_creer_decor()
 	_creer_murs()
+	_camera = Camera2D.new()
+	_camera.anchor_mode = Camera2D.ANCHOR_MODE_FIXED_TOP_LEFT
+	add_child(_camera)
 	_creer_ambiance()
+	_creer_fx()
 	_creer_hud()
 	_placer_joueur()
 	for n in get_tree().get_nodes_in_group("apres_victoire"):
@@ -93,12 +105,46 @@ func _sequence_arrivee() -> void:
 		# On ne quitte pas une porte non réussie : après un échec, on recommence tout de suite.
 		if GameState.minijeu_tente(minijeu_nom) and dialogue_echec != "":
 			await Dialogue.jouer(dialogue_echec)
+		await _avant_minijeu()
 		lancer_minijeu()
 
 
 ## Point d'extension : appelé quand la séquence d'arrivée est finie.
 func _arrivee_terminee() -> void:
 	pass
+
+
+## Point d'extension : appelé juste avant le lancement automatique du minijeu
+## (c'est là que les choix à conséquences se posent : mise, loupe...).
+func _avant_minijeu() -> void:
+	pass
+
+
+## Point d'extension : événement déclenché par une Sortie (propriété `evenement_avant`)
+## avant de franchir une porte. À attendre avec `await`.
+func evenement(_nom: String) -> void:
+	pass
+
+
+## Secoue la caméra (tremblement de terre des Limbes, impact...).
+func trembler(force: float, duree: float) -> void:
+	_tremblement_force = force
+	_tremblement = duree
+	_tremblement_total = duree
+
+
+var _tremblement_total := 0.0
+
+
+func _process(delta: float) -> void:
+	if _camera == null:
+		return
+	if _tremblement > 0.0:
+		_tremblement -= delta
+		var k := clampf(_tremblement / maxf(_tremblement_total, 0.01), 0.0, 1.0)
+		_camera.offset = Vector2(randf_range(-1, 1), randf_range(-1, 1)) * _tremblement_force * k
+	elif _camera.offset != Vector2.ZERO:
+		_camera.offset = Vector2.ZERO
 
 
 ## Lance le minijeu du lieu.
@@ -132,7 +178,10 @@ func _creer_decor() -> void:
 	s.name = "Decor"
 	s.texture = decor
 	s.centered = false
-	s.scale = Vector2(4, 4)
+	# Le décor est une image vectorielle (SVG) ou un PNG : il s'ajuste à l'écran de jeu,
+	# quelle que soit sa taille d'origine, avec un filtrage doux (pas de pixels carrés).
+	s.scale = taille_ecran / decor.get_size()
+	s.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	s.z_index = -100
 	s.y_sort_enabled = false
 	add_child(s)
@@ -179,6 +228,7 @@ func _creer_ambiance() -> void:
 		l.energy = energie_lumiere
 		l.blend_mode = Light2D.BLEND_MODE_ADD
 		add_child(l)
+		lumieres_noeuds.append(l)
 	# Glow : les éléments clairs (modulate > 1, lumières, dorures) rayonnent
 	if glow > 0.0:
 		var env := Environment.new()
@@ -195,22 +245,29 @@ func _creer_ambiance() -> void:
 		var we := WorldEnvironment.new()
 		we.environment = env
 		add_child(we)
-	# Vignette
+	# Passe « cinéma » : vignette, grain de pellicule, aberration chromatique, glitch.
 	var couche := CanvasLayer.new()
 	couche.layer = 5
 	add_child(couche)
-	if vignette > 0.0:
-		var fond := ColorRect.new()
-		fond.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		var mat := ShaderMaterial.new()
-		var sh := Shader.new()
-		sh.code = "shader_type canvas_item;\nuniform float force = 0.35;\nvoid fragment() {\n\tvec2 uv = UV - vec2(0.5);\n\tfloat d = dot(uv, uv) * 2.0;\n\tCOLOR = vec4(0.04, 0.04, 0.12, clamp(d * force * 1.6, 0.0, 0.8));\n}\n"
-		mat.shader = sh
-		mat.set_shader_parameter("force", vignette)
-		fond.material = mat
-		couche.add_child(fond)
-		fond.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	var fond := ColorRect.new()
+	fond.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_film = ShaderMaterial.new()
+	_film.shader = preload("res://shaders/film.gdshader")
+	_film.set_shader_parameter("vignette", vignette * 1.7)
+	_film.set_shader_parameter("aberration", 0.0007)
+	fond.material = _film
+	couche.add_child(fond)
+	fond.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	_creer_particules()
+
+
+func _creer_fx() -> void:
+	if fx == "aucun":
+		return
+	var effets := FxLieu.new()
+	effets.name = "Fx"
+	add_child(effets)
+	effets.demarrer(self, fx, _film)
 
 
 func _creer_particules() -> void:

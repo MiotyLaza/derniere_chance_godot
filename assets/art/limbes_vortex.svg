@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1800" viewBox="0 0 1800 1800">
+  <defs>
+    <radialGradient id="noyau" cx="900" cy="900" r="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF2C4"/>
+      <stop offset="0.10" stop-color="#F5C842" stop-opacity="0.95"/>
+      <stop offset="0.28" stop-color="#7A4FC4" stop-opacity="0.85"/>
+      <stop offset="0.55" stop-color="#2A2F7A" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#0E1A3A"/>
+    </radialGradient>
+    <radialGradient id="nuage1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8E6BE0" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8E6BE0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nuage2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F5C842" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#F5C842" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nuage3" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4C86E8" stop-opacity="0.50"/>
+      <stop offset="1" stop-color="#4C86E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bras" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFE9A8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFE9A8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1800" height="1800" fill="url(#noyau)"/>
+  <!-- nuages de brume -->
+  <ellipse cx="520" cy="620" rx="420" ry="230" fill="url(#nuage1)" transform="rotate(-24 520 620)"/>
+  <ellipse cx="1300" cy="520" rx="460" ry="200" fill="url(#nuage3)" transform="rotate(18 1300 520)"/>
+  <ellipse cx="1180" cy="1280" rx="480" ry="240" fill="url(#nuage1)" transform="rotate(-32 1180 1280)"/>
+  <ellipse cx="560" cy="1260" rx="400" ry="210" fill="url(#nuage3)" transform="rotate(26 560 1260)"/>
+  <ellipse cx="900" cy="900" rx="520" ry="150" fill="url(#nuage2)" transform="rotate(-12 900 900)"/>
+  <ellipse cx="900" cy="900" rx="620" ry="170" fill="url(#nuage2)" transform="rotate(62 900 900)"/>
+  <!-- bras du tourbillon -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M900 900 C1020 700 1340 640 1560 820 C1700 940 1660 1180 1480 1320" stroke="url(#bras)" stroke-width="46"/>
+    <path d="M900 900 C720 1010 520 880 480 700 C440 520 580 340 780 300" stroke="url(#bras)" stroke-width="40"/>
+    <path d="M900 900 C1060 1040 1000 1300 800 1400 C640 1480 400 1420 300 1240" stroke="url(#bras)" stroke-width="44"/>
+    <path d="M900 900 C760 760 800 560 960 480 C1100 410 1300 440 1400 560" stroke="url(#bras)" stroke-width="36"/>
+    <path d="M900 900 C1180 880 1380 1020 1400 1240" stroke="url(#bras)" stroke-width="30" opacity="0.7"/>
+    <path d="M900 900 C640 920 460 1100 460 1300" stroke="url(#bras)" stroke-width="30" opacity="0.7"/>
+  </g>
+  <!-- filaments d'or -->
+  <g fill="none" stroke="#F5C842" stroke-linecap="round" opacity="0.55">
+    <path d="M900 900 C1080 760 1300 760 1480 880" stroke-width="3"/>
+    <path d="M900 900 C760 1080 560 1100 380 1000" stroke-width="3"/>
+    <path d="M900 900 C980 1100 1160 1220 1340 1190" stroke-width="2"/>
+    <path d="M900 900 C820 720 640 640 470 700" stroke-width="2"/>
+  </g>
+  <circle cx="900" cy="900" r="120" fill="#FFF7DA" opacity="0.55"/>
+  <circle cx="900" cy="900" r="46" fill="#FFFFFF" opacity="0.9"/>
+</svg>

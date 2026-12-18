@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="nuit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070B22"/><stop offset="1" stop-color="#1B2468"/></linearGradient>
+    <linearGradient id="brique" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A2A28"/><stop offset="1" stop-color="#2E1214"/></linearGradient>
+    <linearGradient id="neige" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B8C6F0"/><stop offset="1" stop-color="#E8F0FF"/></linearGradient>
+    <linearGradient id="porte" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE49A"/><stop offset="1" stop-color="#FF9A30"/></linearGradient>
+    <radialGradient id="chaud" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFC060" stop-opacity="0.85"/><stop offset="0.5" stop-color="#FF8A30" stop-opacity="0.28"/><stop offset="1" stop-color="#FF8A30" stop-opacity="0"/></radialGradient>
+    <radialGradient id="neon" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FF4FA8" stop-opacity="0.7"/><stop offset="1" stop-color="#FF4FA8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rayon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD58A" stop-opacity="0.75"/><stop offset="1" stop-color="#FFD58A" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#nuit)"/>
+  <!-- façade -->
+  <rect x="0" y="0" width="1600" height="650" fill="url(#brique)"/>
+  <g stroke="#1A0A0C" stroke-opacity="0.55" stroke-width="3">
+    <path d="M0 40H1600 M0 80H1600 M0 120H1600 M0 160H1600 M0 200H1600 M0 240H1600 M0 280H1600 M0 320H1600 M0 360H1600 M0 400H1600 M0 440H1600 M0 480H1600 M0 520H1600 M0 560H1600 M0 600H1600"/>
+  </g>
+  <!-- grande vitrine -->
+  <rect x="80" y="230" width="360" height="300" fill="#1A0A0C"/>
+  <rect x="96" y="246" width="328" height="268" fill="url(#porte)"/>
+  <path d="M260 246V514 M96 380H424" stroke="#1A0A0C" stroke-width="8"/>
+  <g fill="#7A2A14" opacity="0.7"><circle cx="170" cy="420" r="22"/><rect x="146" y="440" width="48" height="70" rx="16"/><circle cx="330" cy="430" r="20"/><rect x="308" y="448" width="44" height="64" rx="14"/></g>
+  <g fill="#FFD58A" opacity="0.9"><rect x="120" y="360" width="16" height="20" rx="2"/><rect x="380" y="360" width="16" height="20" rx="2"/></g>
+  <ellipse cx="260" cy="400" rx="330" ry="260" fill="url(#chaud)"/>
+  <!-- porte du bar -->
+  <rect x="660" y="190" width="280" height="440" fill="#1A0A0C"/>
+  <rect x="676" y="206" width="248" height="424" fill="#7A4A26"/>
+  <rect x="696" y="230" width="208" height="150" fill="#4A2C1A"/><rect x="696" y="410" width="208" height="190" fill="#4A2C1A"/>
+  <rect x="716" y="250" width="168" height="110" fill="url(#porte)" opacity="0.95"/>
+  <circle cx="900" cy="430" r="14" fill="#F5C842"/>
+  <path d="M676 206H924" stroke="#C98A4B" stroke-width="5"/>
+  <!-- rayons de lumière sortant du bar -->
+  <path d="M660 630L920 630L1160 900H420Z" fill="url(#rayon)" opacity="0.55"/>
+  <!-- enseigne -->
+  <ellipse cx="800" cy="110" rx="420" ry="150" fill="url(#neon)"/>
+  <rect x="610" y="60" width="380" height="110" rx="14" fill="#1B0A22" stroke="#FF4FA8" stroke-width="6"/>
+  <g fill="none" stroke="#FF8AC8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M668 98V142 M668 98H696Q714 98 714 112Q714 122 696 122H668 M668 122H700Q720 122 720 133Q720 142 700 142H668"/>
+    <path d="M752 142L784 98L816 142 M762 130H806"/>
+    <path d="M858 142V98H890Q908 98 908 112Q908 126 890 126H858 M886 126L914 142"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.95">
+    <path d="M668 98V142 M668 98H696Q714 98 714 112Q714 122 696 122H668 M668 122H700Q720 122 720 133Q720 142 700 142H668"/>
+    <path d="M752 142L784 98L816 142 M762 130H806"/>
+    <path d="M858 142V98H890Q908 98 908 112Q908 126 890 126H858 M886 126L914 142"/>
+  </g>
+  <!-- neige du perron -->
+  <path d="M0 650Q300 620 700 640T1600 630V900H0Z" fill="url(#neige)"/>
+  <path d="M0 700Q400 680 800 700T1600 690V900H0Z" fill="#DDE6FF" opacity="0.8"/>
+  <ellipse cx="800" cy="680" rx="360" ry="60" fill="url(#chaud)"/>
+  <!-- marche -->
+  <rect x="640" y="630" width="320" height="26" fill="#C8D4F0"/><rect x="620" y="650" width="360" height="22" fill="#B0BEE0"/>
+</svg>

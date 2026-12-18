@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="mur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCD8EC"/>
+      <stop offset="0.55" stop-color="#F4F1EA"/>
+      <stop offset="1" stop-color="#FFFBEF"/>
+    </linearGradient>
+    <linearGradient id="or" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE98A"/>
+      <stop offset="0.45" stop-color="#F5C842"/>
+      <stop offset="1" stop-color="#B8861C"/>
+    </linearGradient>
+    <linearGradient id="tranche" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9C97B8"/>
+      <stop offset="1" stop-color="#2A2F5A"/>
+    </linearGradient>
+    <linearGradient id="reflet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#1B1F3B" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="tapis" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C99A2E"/>
+      <stop offset="0.12" stop-color="#FFE98A"/>
+      <stop offset="0.5" stop-color="#FFF4C2"/>
+      <stop offset="0.88" stop-color="#FFE98A"/>
+      <stop offset="1" stop-color="#C99A2E"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="640" cy="260" r="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF4C2" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFF4C2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="oeil" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#FFF0B0"/>
+      <stop offset="1" stop-color="#F5C842" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="solClip">
+      <path d="M0 214H1280V520L1258 540L1270 580L1236 612L1244 660L1210 690L1150 676L1100 704L1020 690L960 712L880 692L800 708L700 686L610 712L520 690L430 710L340 688L250 708L170 684L100 700L60 672L36 640L46 600L14 570L26 520L0 500Z"/>
+    </clipPath>
+    <path id="ligneA" d="M80 0h80v80h-80z M240 0h80v80h-80z M400 0h80v80h-80z M560 0h80v80h-80z M720 0h80v80h-80z M880 0h80v80h-80z M1040 0h80v80h-80z M1200 0h80v80h-80z"/>
+    <path id="ligneB" d="M0 0h80v80h-80z M160 0h80v80h-80z M320 0h80v80h-80z M480 0h80v80h-80z M640 0h80v80h-80z M800 0h80v80h-80z M960 0h80v80h-80z M1120 0h80v80h-80z"/>
+  </defs>
+
+  <!-- ========== SOL : tranche de l'île flottante ========== -->
+  <path d="M0 230H1280V540L1258 556L1270 596L1236 630L1244 680L1210 712L1150 700L1100 728L1020 712L960 740L880 716L800 734L700 710L610 738L520 714L430 736L340 712L250 734L170 708L100 726L60 696L36 664L46 624L14 594L26 544L0 524Z" fill="url(#tranche)"/>
+
+  <!-- ========== SOL : dalles ========== -->
+  <g clip-path="url(#solClip)">
+    <rect x="0" y="214" width="1280" height="520" fill="#F1EEE6"/>
+    <g fill="#D9D8E8">
+      <use href="#ligneA" y="214"/>
+      <use href="#ligneB" y="294"/>
+      <use href="#ligneA" y="374"/>
+      <use href="#ligneB" y="454"/>
+      <use href="#ligneA" y="534"/>
+      <use href="#ligneB" y="614"/>
+      <use href="#ligneA" y="694"/>
+    </g>
+    <!-- dalles décalées / soulevées -->
+    <path d="M880 454h80v80h-80z" fill="#FFFFFF" opacity="0.7"/>
+    <path d="M320 534l80-6v82l-80 4z" fill="#CFCDE2"/>
+    <path d="M320 534l80-6" stroke="#FFFFFF" stroke-width="3" opacity="0.8"/>
+    <path d="M1040 294h80v80h-80z" fill="#C9C6E0" opacity="0.9"/>
+    <!-- joints -->
+    <g stroke="#B9B6D2" stroke-width="2" opacity="0.7" fill="none">
+      <path d="M0 294H1280 M0 374H1280 M0 454H1280 M0 534H1280 M0 614H1280 M0 694H1280"/>
+      <path d="M80 214V734 M160 214V734 M240 214V734 M320 214V734 M400 214V734 M480 214V734 M560 214V734 M640 214V734 M720 214V734 M800 214V734 M880 214V734 M960 214V734 M1040 214V734 M1120 214V734 M1200 214V734"/>
+    </g>
+    <rect x="0" y="214" width="1280" height="520" fill="url(#reflet)"/>
+    <rect x="0" y="214" width="1280" height="520" fill="url(#halo)"/>
+
+    <!-- tapis doré -->
+    <rect x="516" y="214" width="248" height="520" fill="#B8861C"/>
+    <rect x="524" y="214" width="232" height="520" fill="url(#tapis)"/>
+    <g fill="#E3B23C" opacity="0.9">
+      <path d="M640 236l14 18-14 18-14-18z"/>
+      <path d="M640 316l14 18-14 18-14-18z"/>
+      <path d="M640 396l14 18-14 18-14-18z"/>
+      <path d="M640 476l14 18-14 18-14-18z"/>
+      <path d="M640 556l14 18-14 18-14-18z"/>
+      <path d="M640 636l14 18-14 18-14-18z"/>
+    </g>
+    <path d="M540 214V734 M740 214V734" stroke="#FFFFFF" stroke-width="2" opacity="0.6"/>
+
+    <!-- fissures dorées -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#F5C842" stroke-width="12" opacity="0.18">
+        <path d="M516 330L440 372L420 440L330 470L300 560L210 600L190 690"/>
+        <path d="M764 300L840 350L860 420L960 440L990 520L1080 560L1100 650"/>
+        <path d="M600 560L560 620L580 690 M700 540L760 610L730 690"/>
+        <path d="M120 260L170 320L150 380L240 400"/>
+        <path d="M1160 250L1120 310L1180 350L1150 410"/>
+      </g>
+      <g stroke="#FFD65A" stroke-width="4">
+        <path d="M516 330L440 372L420 440L330 470L300 560L210 600L190 690"/>
+        <path d="M764 300L840 350L860 420L960 440L990 520L1080 560L1100 650"/>
+        <path d="M600 560L560 620L580 690 M700 540L760 610L730 690"/>
+        <path d="M120 260L170 320L150 380L240 400"/>
+        <path d="M1160 250L1120 310L1180 350L1150 410"/>
+      </g>
+      <g stroke="#FFFFFF" stroke-width="1.5" opacity="0.9">
+        <path d="M516 330L440 372L420 440L330 470L300 560L210 600L190 690"/>
+        <path d="M764 300L840 350L860 420L960 440L990 520L1080 560L1100 650"/>
+      </g>
+    </g>
+    <!-- bord abîmé : liseré clair -->
+    <path d="M0 500L26 520L14 570L46 600L36 640L60 672L100 700L170 684L250 708L340 688L430 710L520 690L610 712L700 686L800 708L880 692L960 712L1020 690L1100 704L1150 676L1210 690L1244 660L1236 612L1270 580L1258 540L1280 520" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.8"/>
+  </g>
+
+  <!-- ========== MUR DU FOND ========== -->
+  <path fill-rule="evenodd" fill="url(#mur)" d="M0 0H1280V206H0Z
+      M298 34L372 14L424 66L402 126L332 152L286 104Z
+      M876 6L960 28L1014 90L984 150L902 172L858 100Z
+      M18 52L84 34L116 96L64 142L16 122Z
+      M1186 40L1250 58L1262 120L1206 150L1168 100Z"/>
+  <!-- moulures -->
+  <g fill="none" stroke="#C9C4DE" stroke-width="3">
+    <path d="M0 24H290 M430 24H860 M1020 24H1280 M0 176H1280"/>
+    <path d="M150 24V176 M560 24V176 M720 24V176 M1140 24V176" opacity="0.6"/>
+  </g>
+  <!-- oculus central -->
+  <circle cx="640" cy="104" r="78" fill="#F5C842"/>
+  <circle cx="640" cy="104" r="66" fill="#FFF8DE"/>
+  <circle cx="640" cy="104" r="62" fill="url(#oeil)"/>
+  <g stroke="#E3B23C" stroke-width="3" opacity="0.8">
+    <path d="M640 42V166 M578 104H702 M596 60L684 148 M684 60L596 148"/>
+  </g>
+  <path d="M606 52L640 90L618 128L650 160" stroke="#B8861C" stroke-width="3" fill="none"/>
+
+  <!-- bords brisés dorés autour des trous -->
+  <g fill="none" stroke-linejoin="round">
+    <g stroke="#F5C842" stroke-width="12" opacity="0.28">
+      <path d="M298 34L372 14L424 66L402 126L332 152L286 104Z"/>
+      <path d="M876 6L960 28L1014 90L984 150L902 172L858 100Z"/>
+      <path d="M18 52L84 34L116 96L64 142L16 122Z"/>
+      <path d="M1186 40L1250 58L1262 120L1206 150L1168 100Z"/>
+    </g>
+    <g stroke="#FFD65A" stroke-width="4">
+      <path d="M298 34L372 14L424 66L402 126L332 152L286 104Z"/>
+      <path d="M876 6L960 28L1014 90L984 150L902 172L858 100Z"/>
+      <path d="M18 52L84 34L116 96L64 142L16 122Z"/>
+      <path d="M1186 40L1250 58L1262 120L1206 150L1168 100Z"/>
+    </g>
+  </g>
+
+  <!-- colonnes brisées -->
+  <g>
+    <path d="M0 0H62V60L48 74L64 96L40 118L58 150L50 214H0Z" fill="#E6E2F2"/>
+    <path d="M0 0H18V214H0Z" fill="#FFFFFF" opacity="0.7"/>
+    <path d="M62 0V60L48 74L64 96L40 118L58 150L50 214" stroke="#B9B4D2" stroke-width="3" fill="none"/>
+    <path d="M1280 0H1226V40L1240 60L1222 86L1240 120L1228 160L1236 214H1280Z" fill="#E6E2F2"/>
+    <path d="M1280 0H1262V214H1280Z" fill="#FFFFFF" opacity="0.5"/>
+    <path d="M1226 0V40L1240 60L1222 86L1240 120L1228 160L1236 214" stroke="#B9B4D2" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- plinthe dorée -->
+  <rect x="0" y="190" width="1280" height="26" fill="url(#or)"/>
+  <rect x="0" y="190" width="1280" height="4" fill="#FFF6C8"/>
+  <rect x="0" y="212" width="1280" height="8" fill="#1B1F3B" opacity="0.28"/>
+  <g fill="#B8861C" opacity="0.6">
+    <path d="M0 200h1280v2H0z"/>
+  </g>
+</svg>

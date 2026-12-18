@@ -101,3 +101,27 @@ Sur une `Sortie`, renseigner `drapeau_requis`. Un minijeu réussi pose automatiq
 - Compléter `retour_succes()` et `retour_echec()` dans les minijeux (tweens, sons, particules).
 - Ajouter de la musique et des sons de pas, d'interaction et de transition.
 - Passer à une caméra qui suit le joueur dans un lieu plus grand (nœud `Camera2D`).
+
+---
+
+# Mise à jour v4 : prologue animé, déplacement, visuels, choix
+
+## Touches ajoutées
+
+| Action | Touches |
+|---|---|
+| Course éclair (esquive avec traînée) | Maj |
+| Choisir une option (choix à conséquences) | Haut/Bas puis E / Entrée, touches 1-4, ou souris |
+| Passer le prologue animé | Maintenir Entrée / Espace / Échap |
+
+## Nouveautés
+
+- **Prologue animé** : `scenes/prologue.tscn` + `scripts/prologue.gd`. Toute la chronologie (plans, durées, textes, flashs) est dans `_lancer()`.
+- **Visuels** : tous les décors sont des SVG dans `assets/art/` (modifiables avec Inkscape ou un éditeur de texte). `Lieu.decor` accepte aussi un PNG : il s'ajuste automatiquement à 1280 x 720. La propriété `fx` d'un lieu active ses effets animés (`scripts/fx_lieu.gd`).
+- **Déplacement** : inertie, inclinaison, écrasement à l'arrêt, poussière, pas, course éclair (`scripts/joueur.gd`). Les PNJ flânent (`Pnj.errance`) et peuvent marcher (`await pnj.aller_vers(point)`).
+- **Choix à conséquences** : `await Dialogue.choisir(nom, question, [{"t": "...", "info": "...", "actif": true}, ...])` retourne l'index choisi. Trois choix sont en place :
+  1. Aeliora propose une loupe avant la porte d'ambre (acheter / refuser / dérober) ;
+  2. Ozmaros propose un pari avant la porte verte (miser 10 ou 25 cristaux, ou non) ;
+  3. Vyrelle propose une bouteille après sa défaite (la prendre ou la refuser).
+  Les conséquences (cristaux, loupe, difficulté de la porte 3, confiance d'Aeliora, bilan de fin) sont dans `GameState` (`faire_choix`, `confiance`, `mise`, `resume_choix`).
+- Pour ajouter un choix avant une porte : renseigner `evenement_avant` sur la `Sortie` et implémenter `evenement(nom)` dans le script du lieu ; avant un minijeu : surcharger `_avant_minijeu()`.

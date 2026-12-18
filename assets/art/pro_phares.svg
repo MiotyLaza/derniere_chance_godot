@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <radialGradient id="f" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.22" stop-color="#FFFBE0"/><stop offset="0.55" stop-color="#FFF0A0" stop-opacity="0.5"/><stop offset="1" stop-color="#FFF0A0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#02040C"/>
+  <ellipse cx="560" cy="470" rx="560" ry="420" fill="url(#f)"/>
+  <ellipse cx="1040" cy="470" rx="560" ry="420" fill="url(#f)"/>
+  <circle cx="560" cy="470" r="120" fill="#FFFFFF"/><circle cx="1040" cy="470" r="120" fill="#FFFFFF"/>
+  <g fill="url(#r)">
+    <rect x="-100" y="462" width="1800" height="16"/><rect x="-100" y="446" width="1800" height="4" opacity="0.7"/><rect x="-100" y="490" width="1800" height="4" opacity="0.7"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-linecap="round" opacity="0.7">
+    <path d="M560 470L60 150 M560 470L120 40 M560 470L330 0 M1040 470L1540 150 M1040 470L1480 40 M1040 470L1270 0 M560 470L40 760 M1040 470L1560 760 M560 470L300 900 M1040 470L1300 900" stroke-width="5"/>
+  </g>
+</svg>

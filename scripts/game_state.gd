@@ -32,6 +32,15 @@ var ui_ouverte := false
 ## Récompense du dernier minijeu, pour l'écran de fin de minijeu.
 var derniere_recompense := 0
 
+## Choix à conséquences : identifiant -> texte résumé (affiché dans le bilan de fin).
+var choix: Dictionary = {}
+## Confiance d'Aeliora : monte quand Eldrion est honnête, baisse quand il triche.
+var confiance := 0
+## Cristaux misés auprès d'Ozmaros (rendus x3 en cas de victoire, perdus sinon).
+var mise := 0
+## Supplément de prix de la loupe si Aeliora a surpris Eldrion en train de la voler.
+var surcout_loupe := 0
+
 ## Repère (Marker2D) où le joueur apparaît dans la prochaine scène.
 var point_arrivee := ""
 ## Scène à rejoindre à la fin d'un minijeu.
@@ -80,9 +89,44 @@ func ajouter_cristaux(n: int) -> void:
 	cristaux_changes.emit(cristaux)
 
 
+## Prix actuel d'un article (la loupe coûte plus cher si Eldrion a tenté de la voler).
+func prix(article: String) -> int:
+	var p: int = PRIX[article]
+	if article == "loupe":
+		p += surcout_loupe
+	return p
+
+
+## Texte du bilan de fin : une ligne par choix fait pendant la partie.
+func resume_choix() -> Array[String]:
+	var lignes: Array[String] = []
+	match choix.get("loupe", ""):
+		"achetee": lignes.append("La loupe d'Aeliora : achetée (-15 cristaux)")
+		"refusee":
+			if a_drapeau("fierte_loupe"):
+				lignes.append("La loupe d'Aeliora : refusée, et la porte d'ambre vaincue sans elle (+15)")
+			else:
+				lignes.append("La loupe d'Aeliora : refusée")
+		"volee": lignes.append("La loupe d'Aeliora : dérobée, sans qu'elle dise rien")
+		"vol_rate": lignes.append("La loupe d'Aeliora : vol raté (-10 cristaux, prix majoré)")
+	if choix.has("pari"):
+		lignes.append("Le pari d'Ozmaros : " + str(choix["pari"]))
+	match choix.get("vyrelle", ""):
+		"bouteille": lignes.append("Le cadeau de Vyrelle : la bouteille emportée (+25 cristaux)")
+		"refus": lignes.append("Le cadeau de Vyrelle : refusé, un bonbon offert")
+	return lignes
+
+
+## Enregistre un choix à conséquences (pour le bilan de fin) et ajuste la confiance.
+func faire_choix(id: String, resume: String, delta_confiance := 0) -> void:
+	choix[id] = resume
+	confiance += delta_confiance
+	poser_drapeau("choix_" + id)
+
+
 ## Achète un article de la boutique. Retourne "ok", "pauvre" ou "plein".
 func acheter(article: String) -> String:
-	var prix: int = PRIX[article]
+	var prix: int = self.prix(article)
 	if article == "chocolat":
 		if a_chocolat:
 			return "plein"
@@ -104,6 +148,8 @@ func utiliser(article: String) -> bool:
 	if stock.get(article, 0) <= 0:
 		return false
 	stock[article] -= 1
+	if article == "loupe":
+		poser_drapeau("loupe_utilisee")
 	stock_change.emit()
 	return true
 
@@ -120,13 +166,27 @@ func multiplicateur_vitesse() -> float:
 func enregistrer_minijeu(nom: String, reussi: bool, etoiles: int) -> void:
 	var ancien: Dictionary = minijeux.get(nom, {"reussi": false, "score": 0, "tentatives": 0})
 	var deja_reussi: bool = ancien["reussi"]
+	var bonus := 0
+	# Pari d'Ozmaros : la mise est rendue x3 à la première victoire, perdue au premier échec.
+	if nom == "pari" and mise > 0:
+		if reussi:
+			bonus = mise * 3
+			choix["pari"] = "%d cristaux misés, gagnés (+%d)" % [mise, bonus]
+		else:
+			choix["pari"] = "%d cristaux misés, perdus" % mise
+		mise = 0
+	# Porte 1 sans loupe : la fierté paie.
+	if nom == "ivresse" and reussi and not deja_reussi \
+			and choix.get("loupe", "") == "refusee" and not a_drapeau("loupe_utilisee"):
+		bonus += 15
+		poser_drapeau("fierte_loupe")
 	minijeux[nom] = {
 		"reussi": reussi or deja_reussi,
 		"score": maxi(int(ancien["score"]), etoiles),
 		"tentatives": int(ancien["tentatives"]) + 1,
 	}
 	if reussi:
-		derniere_recompense = 20 + 5 * etoiles
+		derniere_recompense = 20 + 5 * etoiles + bonus
 		etoiles_total += etoiles
 		poser_drapeau(drapeau_minijeu(nom))
 	else:
@@ -159,6 +219,10 @@ func reinitialiser() -> void:
 	a_chocolat = false
 	etoiles_total = 0
 	derniere_recompense = 0
+	choix.clear()
+	confiance = 0
+	mise = 0
+	surcout_loupe = 0
 	ui_ouverte = false
 	point_arrivee = ""
 	lieu_retour = ""
@@ -177,6 +241,7 @@ func _creer_actions() -> void:
 		"droite": [KEY_RIGHT, KEY_D],
 		"interagir": [KEY_E, KEY_SPACE, KEY_ENTER, KEY_KP_ENTER],
 		"objet": [KEY_X],
+		"course": [KEY_SHIFT],
 	}
 	for action in touches:
 		if not InputMap.has_action(action):

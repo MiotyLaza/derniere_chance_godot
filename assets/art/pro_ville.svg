@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050818"/>
+      <stop offset="0.45" stop-color="#101A4A"/>
+      <stop offset="0.8" stop-color="#2B3C8A"/>
+      <stop offset="1" stop-color="#5A5FA8"/>
+    </linearGradient>
+    <radialGradient id="lune" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF6D0" stop-opacity="0.95"/>
+      <stop offset="0.25" stop-color="#FFF0B0" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFF0B0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampe" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFD98A" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFD98A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rose" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FF4FA8" stop-opacity="0.55"/><stop offset="1" stop-color="#FF4FA8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="loin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26357E"/><stop offset="1" stop-color="#3C4C9A"/></linearGradient>
+    <linearGradient id="milieu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#131C4E"/><stop offset="1" stop-color="#1C2764"/></linearGradient>
+    <linearGradient id="proche" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#090E2C"/><stop offset="1" stop-color="#0E1538"/></linearGradient>
+    <linearGradient id="nuage" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A94E0" stop-opacity="0"/><stop offset="0.5" stop-color="#8A94E0" stop-opacity="0.35"/><stop offset="1" stop-color="#8A94E0" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#ciel)"/>
+  <g fill="#FFFFFF">
+    <circle cx="80" cy="70" r="2" opacity="0.9"/><circle cx="210" cy="140" r="1.6" opacity="0.7"/><circle cx="340" cy="40" r="2.2" opacity="0.9"/><circle cx="470" cy="180" r="1.5" opacity="0.6"/><circle cx="620" cy="90" r="2" opacity="0.9"/><circle cx="760" cy="30" r="1.8" opacity="0.8"/><circle cx="900" cy="150" r="1.6" opacity="0.7"/><circle cx="1010" cy="60" r="2" opacity="0.9"/><circle cx="1330" cy="40" r="2" opacity="0.9"/><circle cx="1450" cy="170" r="1.6" opacity="0.7"/><circle cx="1540" cy="80" r="2.2" opacity="0.9"/><circle cx="130" cy="260" r="1.4" opacity="0.6"/><circle cx="560" cy="270" r="1.4" opacity="0.6"/><circle cx="1180" cy="230" r="1.4" opacity="0.6"/>
+  </g>
+  <circle cx="1180" cy="250" r="260" fill="url(#lune)"/>
+  <circle cx="1180" cy="250" r="64" fill="#FFF8DC"/>
+  <path d="M1150 230a14 14 0 1 0 28 8M1200 270a9 9 0 1 0 16 3" fill="#E8DFB8" opacity="0.5"/>
+  <ellipse cx="800" cy="300" rx="900" ry="40" fill="url(#nuage)" transform="rotate(-4 800 300)"/>
+  <ellipse cx="500" cy="420" rx="700" ry="30" fill="url(#nuage)" transform="rotate(3 500 420)"/>
+
+  <!-- ville lointaine -->
+  <path d="M0 560V470H70V430H140V490H210V410H250V380H300V470H380V440H450V500H520V450H600V520H680V470H760V420H830V500H900V460H990V520H1070V440H1140V490H1230V450H1300V520H1380V470H1460V430H1540V500H1600V560Z" fill="url(#loin)"/>
+  <!-- église -->
+  <g>
+    <rect x="300" y="330" width="90" height="260" fill="#1B2668"/>
+    <path d="M290 330L345 240L400 330Z" fill="#101A4A"/>
+    <path d="M345 240V200" stroke="#1B2668" stroke-width="5"/><path d="M335 214H355" stroke="#1B2668" stroke-width="4"/>
+    <circle cx="345" cy="376" r="26" fill="#FFE9A0"/><circle cx="345" cy="376" r="26" fill="none" stroke="#101A4A" stroke-width="4"/>
+    <path d="M345 376V358M345 376L358 382" stroke="#101A4A" stroke-width="3" stroke-linecap="round"/>
+    <rect x="334" y="430" width="22" height="42" rx="10" fill="#FFD060"/>
+    <ellipse cx="345" cy="376" rx="80" ry="80" fill="url(#lampe)" opacity="0.5"/>
+  </g>
+  <!-- fenêtres lointaines -->
+  <g fill="#FFD060" opacity="0.75">
+    <path d="M90 480h8v10h-8z M110 500h8v10h-8z M220 440h8v10h-8z M250 470h8v10h-8z M420 470h8v10h-8z M470 500h8v10h-8z M620 480h8v10h-8z M700 490h8v10h-8z M780 450h8v10h-8z M850 490h8v10h-8z M930 490h8v10h-8z M1000 500h8v10h-8z M1090 470h8v10h-8z M1170 500h8v10h-8z M1250 480h8v10h-8z M1330 500h8v10h-8z M1420 470h8v10h-8z M1500 490h8v10h-8z"/>
+  </g>
+
+  <!-- toits intermédiaires -->
+  <path d="M0 640V560L60 520L120 560V530L200 490L260 530V500H340V560L420 520L500 565V540L600 500L680 545V520H780L860 480L940 530V505H1040L1120 540V510L1220 470L1300 520V490H1400L1480 530V510H1600V640Z" fill="url(#milieu)"/>
+  <path d="M60 520L120 560 M200 490L260 530 M600 500L680 545 M860 480L940 530 M1220 470L1300 520 M1440 512L1480 530" stroke="#FFFFFF" stroke-width="5" opacity="0.65" fill="none"/>
+  <g fill="#FFC850">
+    <path d="M70 580h12v16h-12z M94 580h12v16h-12z M220 560h12v16h-12z M440 585h12v16h-12z M470 585h12v16h-12z M620 560h12v16h-12z M700 580h12v16h-12z M880 560h12v16h-12z M960 585h12v16h-12z M1130 575h12v16h-12z M1240 560h12v16h-12z M1330 585h12v16h-12z M1500 570h12v16h-12z"/>
+  </g>
+  <!-- fumée -->
+  <path d="M500 520Q490 470 520 440Q540 410 520 370" stroke="#8A94E0" stroke-width="14" fill="none" opacity="0.22" stroke-linecap="round"/>
+  <path d="M1180 480Q1170 440 1196 410Q1212 384 1196 350" stroke="#8A94E0" stroke-width="12" fill="none" opacity="0.22" stroke-linecap="round"/>
+
+  <!-- toits proches + rue -->
+  <path d="M0 900V700L100 650H220L320 700V660L440 610L560 660V690H700L800 640L900 690V650L1020 600L1140 650V700H1280L1380 650H1500L1600 700V900Z" fill="url(#proche)"/>
+  <path d="M100 650H220 M440 610L560 660 M800 640L900 690 M1020 600L1140 650 M1380 650H1500" stroke="#FFFFFF" stroke-width="8" opacity="0.8" fill="none"/>
+  <path d="M0 700L100 650 M220 650L320 700 M1500 650L1600 700" stroke="#FFFFFF" stroke-width="8" opacity="0.8" fill="none"/>
+  <!-- bar au premier plan : enseigne rose -->
+  <g>
+    <ellipse cx="640" cy="740" rx="190" ry="130" fill="url(#rose)"/>
+    <rect x="590" y="716" width="100" height="34" rx="6" fill="#1B0A22" stroke="#FF4FA8" stroke-width="3"/>
+    <g stroke="#FF8AC8" stroke-width="4" stroke-linecap="round" fill="none"><path d="M610 726V740M610 726H618Q624 726 624 731Q624 735 618 735H610M610 735H620Q626 735 626 739Q626 740 620 740H610"/><path d="M636 740L644 726L652 740M639 736H649"/><path d="M662 740V726H672Q678 726 678 731Q678 735 672 735H662M670 735L678 740"/></g>
+  </g>
+  <!-- lampadaires -->
+  <g>
+    <circle cx="260" cy="770" r="110" fill="url(#lampe)"/><circle cx="1040" cy="760" r="120" fill="url(#lampe)"/><circle cx="1420" cy="780" r="100" fill="url(#lampe)"/>
+    <circle cx="260" cy="770" r="9" fill="#FFF6D0"/><circle cx="1040" cy="760" r="9" fill="#FFF6D0"/><circle cx="1420" cy="780" r="9" fill="#FFF6D0"/>
+  </g>
+  <rect y="860" width="1600" height="40" fill="#050818" opacity="0.7"/>
+</svg>

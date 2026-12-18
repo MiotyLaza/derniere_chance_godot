@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="520" viewBox="0 0 260 520">
+  <defs>
+    <linearGradient id="m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0A0E24"/><stop offset="0.6" stop-color="#141A3C"/><stop offset="1" stop-color="#3A2A30"/></linearGradient>
+    <linearGradient id="reb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFB060" stop-opacity="0"/><stop offset="1" stop-color="#FFB060" stop-opacity="0.9"/></linearGradient>
+  </defs>
+  <!-- ombre/silhouette penchée, vue de dos trois-quarts -->
+  <path d="M96 118Q82 74 120 62Q166 56 172 100Q176 126 158 142L162 168Q214 190 228 270L240 420L210 424L206 520H150L146 430L120 520H70L82 400L60 420L40 300Q40 196 96 168Z" fill="url(#m)"/>
+  <path d="M96 118Q82 74 120 62Q166 56 172 100Q176 126 158 142L162 168Q214 190 228 270L240 420" fill="none" stroke="#FFB060" stroke-width="4" opacity="0.8"/>
+  <path d="M120 62Q100 56 92 78L98 66Q108 52 124 56Z" fill="#0A0E24"/>
+  <!-- cheveux en épis -->
+  <path d="M92 86L82 62L104 70L108 46L126 64L140 44L148 66L170 58L166 82Z" fill="#0A0E24"/>
+  <!-- bras avec clés -->
+  <path d="M60 260Q36 330 52 372L74 366Q70 320 84 270Z" fill="#141A3C"/>
+  <g stroke="#FFD060" stroke-width="3" fill="none"><circle cx="58" cy="392" r="12"/><path d="M58 404V440M58 424H70M58 434H68"/><circle cx="82" cy="386" r="9"/><path d="M82 395V424"/></g>
+  <circle cx="58" cy="392" r="22" fill="#FFD060" opacity="0.2"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#03050F"/><stop offset="1" stop-color="#16225A"/></linearGradient>
+    <linearGradient id="route" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2250"/><stop offset="1" stop-color="#0A0D22"/></linearGradient>
+    <linearGradient id="glace" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9FD0FF" stop-opacity="0"/><stop offset="0.5" stop-color="#9FD0FF" stop-opacity="0.45"/><stop offset="1" stop-color="#9FD0FF" stop-opacity="0"/></linearGradient>
+    <radialGradient id="rouge" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FF3A3A" stop-opacity="0.9"/><stop offset="1" stop-color="#FF3A3A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="caisse" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A6A90"/><stop offset="1" stop-color="#1E2640"/></linearGradient>
+    <linearGradient id="foret" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04081A"/><stop offset="1" stop-color="#0C1634"/></linearGradient>
+    <radialGradient id="horizon" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#6A7ADA" stop-opacity="0.8"/><stop offset="1" stop-color="#6A7ADA" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#ciel)"/>
+  <ellipse cx="800" cy="400" rx="520" ry="110" fill="url(#horizon)"/>
+  <!-- forêt de sapins noirs -->
+  <path d="M0 420L40 330L80 420L110 300L150 420L200 340L240 420L300 290L340 420L400 350L440 420L480 330L520 420H1080L1120 330L1160 420L1220 340L1260 420L1320 290L1360 420L1420 350L1460 420L1500 300L1540 420L1600 330V470H0Z" fill="url(#foret)"/>
+  <!-- route en perspective -->
+  <path d="M700 410H900L1500 900H100Z" fill="url(#route)"/>
+  <path d="M700 410L100 900H0V470H700Z" fill="#CBD8FF" opacity="0.18"/>
+  <path d="M900 410L1500 900H1600V470H900Z" fill="#CBD8FF" opacity="0.18"/>
+  <path d="M692 410L40 900H100L700 410Z M908 410L1560 900H1500L900 410Z" fill="#E8F0FF" opacity="0.85"/>
+  <!-- tirets centraux -->
+  <g fill="#F4F1EA" opacity="0.9">
+    <path d="M797 414H803L806 428H794Z"/><path d="M793 446H807L812 476H788Z"/><path d="M786 510H814L824 566H776Z"/><path d="M773 630H827L846 716H754Z"/><path d="M752 790H848L880 900H720Z"/>
+  </g>
+  <!-- plaques de verglas -->
+  <g>
+    <path d="M610 640Q800 600 1000 650L1100 720Q800 760 520 710Z" fill="url(#glace)"/>
+    <path d="M720 520Q800 505 880 522L920 556Q800 574 690 552Z" fill="url(#glace)"/>
+    <path d="M540 640Q760 620 1000 640" stroke="#FFFFFF" stroke-width="3" opacity="0.4" fill="none"/>
+  </g>
+  <!-- voiture vue de l'arrière -->
+  <g>
+    <ellipse cx="800" cy="764" rx="270" ry="40" fill="#000" opacity="0.55"/>
+    <path d="M590 730L610 640Q620 600 660 592L940 592Q980 600 990 640L1010 730Q1012 748 996 752H604Q588 748 590 730Z" fill="url(#caisse)"/>
+    <path d="M650 596L690 520Q700 498 740 494H860Q900 498 910 520L950 596Z" fill="#141A36"/>
+    <path d="M674 590L706 528Q712 512 740 510H860Q888 512 894 528L926 590Z" fill="#2A3560"/>
+    <path d="M706 528L740 514H800L780 590H690Z" fill="#7A8CCC" opacity="0.25"/>
+    <rect x="610" y="650" width="120" height="44" rx="10" fill="#FF3030"/><rect x="870" y="650" width="120" height="44" rx="10" fill="#FF3030"/>
+    <rect x="626" y="660" width="88" height="24" rx="6" fill="#FFB0A0"/><rect x="886" y="660" width="88" height="24" rx="6" fill="#FFB0A0"/>
+    <ellipse cx="670" cy="672" rx="150" ry="90" fill="url(#rouge)"/><ellipse cx="930" cy="672" rx="150" ry="90" fill="url(#rouge)"/>
+    <rect x="740" y="690" width="120" height="30" rx="4" fill="#F4F1EA"/>
+    <path d="M598 720H1002" stroke="#0A0D22" stroke-width="6"/>
+    <rect x="620" y="736" width="70" height="40" rx="8" fill="#0A0D22"/><rect x="910" y="736" width="70" height="40" rx="8" fill="#0A0D22"/>
+    <path d="M600 735Q610 640 660 600" stroke="#FFFFFF" stroke-width="3" fill="none" opacity="0.3"/>
+  </g>
+  <!-- virage au loin : glissières -->
+  <g stroke="#FFC850" stroke-width="5" opacity="0.9"><path d="M940 408L1000 428 M980 424L1060 454 M1010 436L1110 478"/></g>
+</svg>
