@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Membre** | 4257 (nom et prénom à compléter) |
+| **Membre** | 4257 (RAKOTOARINOSY Mioty) |
 | **Rôle** | Développeur gameplay (logique de jeu) |
 | **Équipe** | 4257, 4247, 4381 |
 | **Heures prévues** | 24 h |
@@ -90,40 +90,3 @@ Je m'occupe de la mécanique du jeu : ce qui se passe quand le joueur parle, agi
 
 ---
 
-## 4. Journal de bord
-
-À compléter chaque jour : heures réelles, ce qui a été fait, problèmes rencontrés.
-
-### Mardi 15 décembre — ___ h réalisées
-- **Fait :**
-- **Problèmes :**
-- **Prochaine étape :**
-
-### Mercredi 16 décembre — ___ h réalisées
-- **Fait :**
-- **Problèmes :**
-- **Prochaine étape :**
-
-### Jeudi 17 décembre — ___ h réalisées
-- **Fait :**
-- **Problèmes :**
-- **Prochaine étape :**
-
-### Vendredi 18 décembre — ___ h réalisées
-- **Fait :**
-- **Problèmes :**
-- **Bilan du dépôt :**
-
----
-
-## 5. Ma contribution à la livraison
-
-- **Mécaniques ajoutées :** choix à conséquences (loupe, pari, bouteille) et boutique avec cristaux d'âme. Je suis responsable de leur logique dans `GameState` et `Dialogue`.
-- **Fichiers dont je suis responsable :** `scripts/game_state.gd`, `scripts/dialogue.gd`, `scripts/transition.gd`, `scripts/joueur.gd`, `scripts/pnj.gd`, `scripts/boutique.gd`, `scripts/lieu*.gd`, `scripts/sortie.gd`, `scripts/ecran_titre.gd`, `scripts/ecran_fin.gd`.
-- **Ressources externes :** aucune ressource externe créée par moi. Les sources sont listées dans `CREDITS.txt`.
-
-## 6. Bilan personnel
-
-- **Ce qui a bien marché :**
-- **Ce que je referais autrement :**
-- **Limites connues dont je suis responsable :** pas de sauvegarde (quitter ramène au prologue), pas de menu pause, clavier et souris uniquement. Ces limites sont déclarées dans la fiche de livraison, section 6.6.
